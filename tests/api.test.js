@@ -55,7 +55,7 @@ test('Register validates and returns no credential; repeated registration is all
   assert.deepEqual(readCollection('users'),before);
 });
 test('Every collection has public list/detail, correct pagination and no sensitive fields', async () => {
-  for(const name of ['students','teachers','subjects','news','classes','majors']) {
+  for(const name of ['students','teachers','subjects','news','classes','majors','menus','bakeries','comics','contacts']) {
     const expected=readCollection(name);
     const list=await request('/api/v1/'+name);
     assert.equal(list.status,200);assert.equal(list.body.meta.total,expected.length);
@@ -67,6 +67,90 @@ test('Every collection has public list/detail, correct pagination and no sensiti
     assert.ok(!JSON.stringify(list.body).includes('password_hash'));
   }
   assert.equal((await request('/api/v1/users')).status,404);
+});
+test('Menus support coffee/non-coffee filter, price sorting and are read-only', async () => {
+  const coffee=await request('/api/v1/menus?type=coffee');
+  assert.equal(coffee.body.meta.total,5);assert.ok(coffee.body.data.every(x=>x.type==='coffee'));
+  const other=await request('/api/v1/menus?type=non-coffee');
+  assert.equal(other.body.meta.total,5);assert.ok(other.body.data.every(x=>x.type==='non-coffee'));
+  const prices=(await request('/api/v1/menus?sort=price&order=desc')).body.data.map(x=>x.price);
+  assert.deepEqual(prices,[...prices].sort((a,b)=>b-a));
+  assert.ok((await request('/api/v1/menus?temperature=iced')).body.data.every(x=>x.temperature==='iced'));
+  assert.ok((await request('/api/v1/menus?is_available=false')).body.data.every(x=>x.is_available===false));
+  assert.equal((await request('/api/v1/menus?search=latte')).body.meta.total,3);
+  assert.equal((await request('/api/v1/menus?type=tea')).status,400);
+  assert.equal((await request('/api/v1/menus?sort=description')).status,400);
+  const token=await login();
+  assert.equal((await request('/api/v1/menus/1','PATCH',{price:1},token)).status,405);
+  assert.equal((await request('/api/v1/menus/1','DELETE',undefined,token)).status,405);
+});
+test('Cake & bakery support type filter, price sorting and are read-only', async () => {
+  const cake=await request('/api/v1/bakeries?type=cake');
+  assert.equal(cake.body.meta.total,5);assert.ok(cake.body.data.every(x=>x.type==='cake'));
+  const bakery=await request('/api/v1/bakeries?type=bakery');
+  assert.equal(bakery.body.meta.total,5);assert.ok(bakery.body.data.every(x=>x.type==='bakery'));
+  const prices=(await request('/api/v1/bakeries?sort=price&order=asc')).body.data.map(x=>x.price);
+  assert.deepEqual(prices,[...prices].sort((a,b)=>a-b));
+  assert.ok((await request('/api/v1/bakeries?unit=slice')).body.data.every(x=>x.unit==='slice'));
+  assert.ok((await request('/api/v1/bakeries?is_available=false')).body.data.every(x=>x.is_available===false));
+  assert.equal((await request('/api/v1/bakeries?search=blueberry')).body.meta.total,2);
+  assert.equal((await request('/api/v1/bakeries?type=coffee')).status,400);
+  const token=await login();
+  assert.equal((await request('/api/v1/bakeries/1','PATCH',{price:1},token)).status,405);
+  assert.equal((await request('/api/v1/bakeries/1','DELETE',undefined,token)).status,405);
+});
+test('Comics support type/genre filters, rating sorting and are read-only', async () => {
+  const manga=await request('/api/v1/comics?type=manga');
+  assert.equal(manga.body.meta.total,5);assert.ok(manga.body.data.every(x=>x.type==='manga'));
+  const comic=await request('/api/v1/comics?type=comic');
+  assert.equal(comic.body.meta.total,5);assert.ok(comic.body.data.every(x=>x.type==='comic'));
+  const ratings=(await request('/api/v1/comics?sort=rating&order=desc')).body.data.map(x=>x.rating);
+  assert.deepEqual(ratings,[...ratings].sort((a,b)=>b-a));
+  const mystery=await request('/api/v1/comics?genre=mystery&type=comic');
+  assert.ok(mystery.body.meta.total>0);assert.ok(mystery.body.data.every(x=>x.genre==='mystery'&&x.type==='comic'));
+  assert.ok((await request('/api/v1/comics?is_available=false')).body.data.every(x=>x.is_available===false));
+  assert.equal((await request('/api/v1/comics?search=detektif')).body.meta.total,1);
+  assert.equal((await request('/api/v1/comics?genre=horror')).status,400);
+  const token=await login();
+  assert.equal((await request('/api/v1/comics/1','PATCH',{price:1},token)).status,405);
+  assert.equal((await request('/api/v1/comics/1','DELETE',undefined,token)).status,405);
+});
+test('Contacts support status/favorite filters and name sorting', async () => {
+  assert.ok((await request('/api/v1/contacts?status=online')).body.data.every(x=>x.status==='online'&&x.last_seen_at===null));
+  assert.ok((await request('/api/v1/contacts?is_favorite=true')).body.data.every(x=>x.is_favorite===true));
+  const names=(await request('/api/v1/contacts?sort=name&limit=100')).body.data.map(x=>x.name);
+  assert.deepEqual(names,[...names].sort((a,b)=>a.localeCompare(b,'id')));
+  assert.equal((await request('/api/v1/contacts?status=busy')).status,400);
+  assert.equal((await request('/api/v1/contacts/1','PATCH',{name:'X'},await login())).status,405);
+});
+test('Chat list summarizes each conversation and matches its detail', async () => {
+  const chats=readCollection('chats'), contacts=readCollection('contacts');
+  const list=await request('/api/v1/chats?limit=100');
+  assert.equal(list.status,200);assert.equal(list.body.meta.total,chats.length);
+  const times=list.body.data.map(x=>x.updated_at);
+  assert.deepEqual(times,[...times].sort().reverse());
+  for(const item of list.body.data) {
+    assert.equal(item.messages,undefined);
+    assert.deepEqual(Object.keys(item.contact),['id','name','avatar_url','status']);
+    const detail=(await request('/api/v1/chats/'+item.id)).body.data;
+    const raw=chats.find(x=>x.id===item.id);
+    assert.deepEqual(detail.contact,contacts.find(x=>x.id===raw.contact_id));
+    assert.deepEqual(detail.messages,raw.messages);
+    assert.equal(detail.last_message,undefined);
+    const last=detail.messages.at(-1);
+    assert.equal(item.last_message.id,last.id);assert.equal(item.last_message.text,last.text);assert.equal(item.updated_at,last.sent_at);
+    assert.equal(item.unread_count,detail.messages.filter(x=>x.sender==='contact'&&!x.is_read).length);
+    assert.equal(detail.unread_count,item.unread_count);
+  }
+  assert.ok((await request('/api/v1/chats?is_pinned=true')).body.data.every(x=>x.is_pinned===true));
+  const search=await request('/api/v1/chats?search=rizal');
+  assert.equal(search.body.meta.total,1);assert.equal(search.body.data[0].contact.name,'Rizal Fadillah');
+  const unread=(await request('/api/v1/chats?sort=unread_count&order=desc')).body.data.map(x=>x.unread_count);
+  assert.deepEqual(unread,[...unread].sort((a,b)=>b-a));
+  assert.equal((await request('/api/v1/chats/999999')).status,404);
+  assert.equal((await request('/api/v1/chats/0')).status,400);
+  assert.equal((await request('/api/v1/chats?sort=text')).status,400);
+  assert.equal((await request('/api/v1/chats/1','DELETE',undefined,await login())).status,405);
 });
 test('Search, AND filters, sorting, empty results and page bounds', async () => {
   const students=await request('/api/v1/students?search=ALYA&class_id=1&gender=female');
@@ -149,7 +233,7 @@ test('Every demo account can log in and returns its matching safe profile', asyn
   }
 });
 test('Pagination reaches every record once and every fixture has a working detail URL', async () => {
-  for(const name of ['students','teachers','subjects','classes','majors','news']) {
+  for(const name of ['students','teachers','subjects','classes','majors','news','menus','bakeries','comics','contacts']) {
     const expected=readCollection(name), collected=[];
     for(let page=1;page<=Math.ceil(expected.length/4);page++) {
       const response=await request(`/api/v1/${name}?page=${page}&limit=4`);
@@ -161,9 +245,9 @@ test('Pagination reaches every record once and every fixture has a working detai
     for(const row of expected) assert.deepEqual((await request(`/api/v1/${name}/${row.id}`)).body.data,row);
   }
 });
-test('All 24 documented success examples match real handler responses', async () => {
+test('All 34 documented success examples match real handler responses', async () => {
   const mapping=require('../mapping.json');
-  assert.equal(mapping.endpoints.length,24);
+  assert.equal(mapping.endpoints.length,34);
   const token=await login();
   for(const endpoint of mapping.endpoints) {
     const url='/api/v1'+endpoint.path.replace(':id','1');

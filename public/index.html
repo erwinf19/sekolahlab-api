@@ -1,4 +1,9 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SekolahLab API — Dokumentasi v1</title><meta name="description" content="Dokumentasi API SekolahLab: autentikasi, siswa, guru, pelajaran, berita, kelas, dan jurusan."><style>*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:28px}body{margin:0;background:#f5f7f9;color:#20313d;font:15px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:#087a67;text-underline-offset:3px}aside{position:fixed;inset:0 auto 0 0;width:256px;background:#102d2b;color:#eff8f5;padding:34px 24px;overflow:auto}.brand{font-size:23px;font-weight:800;letter-spacing:-1px}.brand span{color:#70dfb5}.subbrand{font-size:12px;color:#abc4bd;margin:2px 0 24px}.draft{display:inline-block;border:1px solid #527770;color:#b4ead5;border-radius:6px;font-size:11px;letter-spacing:1px;padding:3px 8px}nav{display:grid;gap:3px;margin-top:26px}nav a{color:#c8dcd5;text-decoration:none;font-size:14px;border-radius:7px;padding:8px 10px}nav a:hover,nav a:focus-visible{background:#244c46;color:white}.side-note{font-size:12px;color:#a0b9b2;margin-top:35px}main{margin-left:256px;max-width:1290px;padding:52px 6vw 60px}section{background:white;border:1px solid #dfe7e7;border-radius:14px;margin-bottom:24px;padding:30px 34px;box-shadow:0 3px 10px #142f2903;scroll-margin-top:24px}.eyebrow{font-size:10px;font-weight:800;letter-spacing:2px;color:#078573}h2{font-size:29px;line-height:1.25;letter-spacing:-.7px;margin:10px 0 18px}h3{font-size:20px;margin:28px 0 10px}h4{font-size:13px;margin:20px 0 8px}p{margin:12px 0}.lead{font-size:17px;color:#52636c;max-width:690px}.notice{background:#eef8f4;border-left:3px solid #12a27f;border-radius:6px;padding:15px 18px;margin:22px 0;color:#264e43}.notice p{margin:8px 0}.stats{display:flex;gap:16px;margin:26px 0}.stats div{flex:1;border:1px solid #e3ece8;border-radius:10px;padding:15px 18px}.stats b{display:block;font-size:32px;line-height:1.3;color:#087461}.stats span{font-size:12px;color:#687977}.chip{display:inline-block;background:#f0f4f5;color:#45615b;padding:3px 9px;border-radius:5px;font-size:11px;font-weight:650}.table-wrap{overflow-x:auto;margin:16px 0}table{border-collapse:collapse;width:100%;font-size:13px;text-align:left}th{background:#f2f6f5;color:#526960;font-size:11px;letter-spacing:.4px}th,td{padding:12px 13px;vertical-align:top;border-bottom:1px solid #e7eeeb}td:first-child{font-weight:600}code{font:12px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere;background:#f0f4f3;border-radius:4px;padding:2px 5px}pre{background:#112d31;color:#d4ede8;border-radius:9px;padding:20px;overflow:auto;line-height:1.65;max-width:100%;tab-size:2}pre code{color:inherit;background:none;padding:0;overflow-wrap:normal;white-space:pre}.muted{font-size:13px;color:#687977}.filters{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin-top:20px}label{display:grid;gap:6px;font-size:12px;font-weight:650}input,select{width:100%;min-width:0;padding:11px 10px;border:1px solid #cad8d4;border-radius:7px;background:white;color:#20313d;font:13px system-ui}input:focus,select:focus{outline:2px solid #0b987a;outline-offset:2px}.endpoint{border:1px solid #dee8e4;border-radius:8px;margin:8px 0;overflow:hidden}.endpoint summary{list-style:none;display:flex;align-items:center;gap:12px;padding:14px;cursor:pointer;flex-wrap:wrap}.endpoint summary::-webkit-details-marker{display:none}.endpoint summary::after{content:'+';margin-left:auto;color:#6c837b;font-size:20px}.endpoint[open] summary::after{content:'−'}.endpoint summary:hover{background:#f6faf8}.endpoint[open] summary{background:#f0f7f4;border-bottom:1px solid #dfe9e4}.endpoint summary code{background:none;padding:0;font-size:12px}.method{font:bold 10px/1.6 ui-monospace,monospace;padding:3px 6px;border-radius:4px;min-width:52px;text-align:center}.get{background:#e0f4ee;color:#076c53}.post{background:#e8efff;color:#2d59a2}.patch{background:#fff1d8;color:#8c5911}.delete{background:#fce8e8;color:#aa3b40}.endpoint-title{font-size:12px;color:#64796f}.access{font-size:10px;border:1px solid #d4dfda;padding:1px 5px;border-radius:4px}.endpoint-body{padding:10px 20px 20px}.endpoint[hidden]{display:none}footer{color:#79918a;font-size:12px;padding:0 8px}.print{display:block;background:none;border:1px solid #557d71;border-radius:6px;color:#c7e5d8;padding:9px 12px;margin-top:18px;cursor:pointer;font:12px system-ui}:focus-visible{outline:2px solid #1a9c7d;outline-offset:3px}@media(min-width:1500px){main{margin-right:auto}}@media(max-width:1000px){aside{width:210px;padding:24px 18px}main{margin-left:210px;padding:30px 24px}section{padding:25px}.endpoint-title{display:none}}@media(max-width:700px){aside{position:static;width:auto;padding:22px}nav{display:flex;overflow:auto;gap:4px;margin-top:18px}nav a{white-space:nowrap;font-size:12px}.side-note,.print{display:none}.subbrand{margin-bottom:12px}main{margin:0;padding:18px 12px}section{padding:22px 18px;border-radius:10px}h2{font-size:25px}.stats{gap:7px}.stats div{padding:10px}.stats b{font-size:27px}.stats span{font-size:10px}.filters{grid-template-columns:1fr 1fr}.filters label:first-child{grid-column:1/-1}.endpoint summary{gap:7px;padding:11px}.endpoint summary code{font-size:11px}.access{display:none}.endpoint-body{padding:8px 12px 16px}pre{padding:14px}th,td{padding:10px;min-width:90px}}@media print{aside,.filters,#result-count,#empty{display:none}main{margin:0;padding:0;max-width:none}section{box-shadow:none;border-radius:0;break-inside:auto}body{font-size:11px;background:white}h2{font-size:20px}pre{white-space:pre-wrap;background:#f2f4f3;color:#122e25}pre code{white-space:pre-wrap;overflow-wrap:anywhere}.endpoint-title{display:inline}.endpoint{break-inside:avoid}a{color:inherit}}[hidden]{display:none!important}.account-gate{margin-top:24px;border:1px solid #cadbd5;border-radius:10px;padding:20px;background:#f8fbfa}.account-gate h3{margin:0 0 6px}.account-form{display:flex;align-items:end;gap:12px;margin-top:16px}.account-form label{flex:1}.account-button{border:0;border-radius:7px;background:#087a67;color:#fff;padding:12px 16px;font:600 13px system-ui;cursor:pointer}.account-button:disabled{opacity:.6;cursor:wait}.account-error{color:#a22e2e}.account-actions{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:12px}.account-gate th,.account-gate td{font-size:13px}.account-gate td code{white-space:nowrap}@media(max-width:700px){.account-form{flex-direction:column;align-items:stretch}.account-actions{align-items:start;flex-direction:column}}@media print{#demo-accounts{display:none!important}}</style></head><body><aside><div class="brand">Sekolah<span>Lab</span></div><div class="subbrand">API untuk belajar & bereksperimen</div><span class="draft">API V1 · SESI 3</span><nav aria-label="Daftar isi"><a href="#overview">Ringkasan</a><a href="#rules">Perilaku API</a><a href="#auth">Autentikasi</a><a href="#endpoints">24 endpoint</a><a href="#queries">Query & pagination</a><a href="#schemas">Struktur data</a><a href="#mutations">Edit & hapus</a><a href="#responses">Respons & error</a><a href="#examples">Contoh frontend</a><a href="#scope">Cakupan versi</a><a href="#sources">Referensi</a></nav><p class="side-note">Data fiktif. Tanpa database.<br>Data statis · perubahan simulasi.</p><button class="print" id="print">Cetak / simpan PDF</button></aside><main><section id="overview"><span class="eyebrow">SEKOLAHLAB / DOKUMENTASI API</span><h2>API sekolah, untuk belajar.</h2><p class="lead">Dokumentasi SekolahLab API. Mulai dari mengambil data, lalu berlatih autentikasi, validasi form, dan respons perubahan data.</p><div class="notice"><strong>24 endpoint telah diimplementasikan · belum dideploy online.</strong><br>Jalankan project lokal atau deploy ke Netlify untuk mencoba API. Login memerlukan JWT_SECRET. Contoh di halaman ini tidak mengirim request secara otomatis.</div><div class="stats"><div><b>24</b><span>endpoint tersedia</span></div><div><b>7</b><span>entitas data</span></div><div><b>0</b><span>database</span></div></div><p><span class="chip">Express</span> <span class="chip">Netlify Functions</span> <span class="chip">JSON statis</span> <span class="chip">Dokumentasi HTML</span></p><p>Halaman depan <code>/</code> menampilkan dokumentasi. Seluruh endpoint API memakai prefix <code>/api/v1</code>. Lokal: http://localhost:3000/api/v1. Domain deployment belum ditentukan.</p><pre><code>https://&lt;nama-site&gt;.netlify.app/api/v1</code></pre><p>Auth, baca data, dan edit/hapus simulasi sudah tersedia. Kelas/jurusan membantu filter dan relasi. Label prioritas pada mapping menunjukkan urutan pembelajaran.</p><div id="demo-accounts" class="account-gate"><h3>Akun untuk mencoba login</h3><p>Daftar 10 akun demo beserta password tersedia di sini. Masukkan password pembuka untuk melihatnya.</p><form id="accounts-unlock" class="account-form"><label for="accounts-password">Password pembuka<input id="accounts-password" type="password" autocomplete="off" maxlength="128" required placeholder="Masukkan password pembuka"></label><button id="accounts-open" class="account-button" type="submit">Buka daftar akun</button></form><p id="accounts-status" role="status" aria-live="polite"></p><div id="accounts-result" hidden><div class="account-actions"><strong id="accounts-count"></strong><button id="accounts-lock" type="button" class="account-button">Kunci kembali</button></div><div class="table-wrap"><table><caption class="muted">Akun fiktif untuk latihan. Gunakan email dan password berikut pada form login aplikasi Anda.</caption><thead><tr><th>Nama</th><th>Role</th><th>Email</th><th>Password</th></tr></thead><tbody id="accounts-rows"></tbody></table></div></div></div></section><section id="rules"><span class="eyebrow">KONTRAK V1</span><h2>Perilaku API.</h2><div class="table-wrap"><table><thead><tr><th>Area</th><th>Rancangan</th></tr></thead><tbody><tr><td>Baca data</td><td>Semua GET data sekolah bersifat publik. Semua nama, akun, dan profil adalah data fiktif.</td></tr><tr><td>Login</td><td>Akun demo tetap; token bertanda tangan berlaku 3.600 detik. GET /auth/me membutuhkan token.</td></tr><tr><td>Register</td><td>Validasi dan respons 201 saja. Akun tidak disimpan, tidak dapat digunakan login, tidak mengembalikan token.</td></tr><tr><td>Edit / hapus</td><td>Hanya admin. PATCH dan DELETE mengembalikan meta.simulation=true dan meta.persisted=false. GET berikutnya tidak berubah.</td></tr><tr><td>Logout</td><td>Frontend menghapus token. Tidak ada endpoint logout/revokasi pada v1; token tetap valid sampai kedaluwarsa.</td></tr><tr><td>Penyimpanan</td><td>Fixture JSON ikut deployment. Ubah fixture lalu deploy ulang untuk memperbarui data dasarnya.</td></tr><tr><td>Relasi</td><td>ID relasi eksplisit, tanpa join otomatis. Detail relasi diambil melalui endpoint lain.</td></tr><tr><td>CORS</td><td>Izinkan semua origin untuk API latihan, tanpa cookie/credentials. Izinkan Authorization, Content-Type dan GET/POST/PATCH/DELETE/OPTIONS.</td></tr><tr><td>Gambar</td><td>Siswa/guru hanya ilustrasi DiceBear dengan seed per ID. Gambar berita berupa URL HTTPS. Gambar berita memakai foto ilustrasi Unsplash (buku, komputer, dan lapangan basket), bukan dokumentasi kejadian nyata. Beberapa berita berbagi gambar. Sumber foto tercantum pada bagian Referensi.</td></tr></tbody></table></div></section><section id="auth"><span class="eyebrow">KONTRAK V1</span><h2>Alur login dan akun demo.</h2><p>Tersedia 10 akun fiktif dengan tiga role: admin, teacher, dan student. <a href="#demo-accounts">Buka daftar akun di beranda</a> untuk melihat email dan password. Admin dapat mencoba edit/hapus; guru dan siswa dapat mengakses profil dan membaca data.</p><ol><li>Kirim email dan password ke <code>POST /api/v1/auth/login</code>.</li><li>Ambil <code>data.access_token</code> dari respons.</li><li>Kirim header berikut ke endpoint yang membutuhkan token.</li><li>Jika mendapat 401 karena token kedaluwarsa, login kembali. Refresh token belum masuk v1.</li></ol><pre><code>Authorization: Bearer &lt;access_token&gt;
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SekolahLab API — Dokumentasi v1</title><meta name="description" content="Dokumentasi API SekolahLab: autentikasi, siswa, guru, pelajaran, berita, kelas, jurusan, menu kafe, cake &amp; bakery, komik, serta kontak dan chat."><style>*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:28px}body{margin:0;background:#f5f7f9;color:#20313d;font:15px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:#087a67;text-underline-offset:3px}aside{position:fixed;inset:0 auto 0 0;width:256px;background:#102d2b;color:#eff8f5;padding:34px 24px;overflow:auto}.brand{font-size:23px;font-weight:800;letter-spacing:-1px}.brand span{color:#70dfb5}.subbrand{font-size:12px;color:#abc4bd;margin:2px 0 24px}.draft{display:inline-block;border:1px solid #527770;color:#b4ead5;border-radius:6px;font-size:11px;letter-spacing:1px;padding:3px 8px}nav{display:grid;gap:3px;margin-top:26px}nav a{color:#c8dcd5;text-decoration:none;font-size:14px;border-radius:7px;padding:8px 10px}nav a:hover,nav a:focus-visible{background:#244c46;color:white}.side-note{font-size:12px;color:#a0b9b2;margin-top:35px}main{margin-left:256px;max-width:1290px;padding:52px 6vw 60px}section{background:white;border:1px solid #dfe7e7;border-radius:14px;margin-bottom:24px;padding:30px 34px;box-shadow:0 3px 10px #142f2903;scroll-margin-top:24px}.eyebrow{font-size:10px;font-weight:800;letter-spacing:2px;color:#078573}h2{font-size:29px;line-height:1.25;letter-spacing:-.7px;margin:10px 0 18px}h3{font-size:20px;margin:28px 0 10px}h4{font-size:13px;margin:20px 0 8px}p{margin:12px 0}.lead{font-size:17px;color:#52636c;max-width:690px}.notice{background:#eef8f4;border-left:3px solid #12a27f;border-radius:6px;padding:15px 18px;margin:22px 0;color:#264e43}.notice p{margin:8px 0}.stats{display:flex;gap:16px;margin:26px 0}.stats div{flex:1;border:1px solid #e3ece8;border-radius:10px;padding:15px 18px}.stats b{display:block;font-size:32px;line-height:1.3;color:#087461}.stats span{font-size:12px;color:#687977}.chip{display:inline-block;background:#f0f4f5;color:#45615b;padding:3px 9px;border-radius:5px;font-size:11px;font-weight:650}.table-wrap{overflow-x:auto;margin:16px 0}table{border-collapse:collapse;width:100%;font-size:13px;text-align:left}th{background:#f2f6f5;color:#526960;font-size:11px;letter-spacing:.4px}th,td{padding:12px 13px;vertical-align:top;border-bottom:1px solid #e7eeeb}td:first-child{font-weight:600}code{font:12px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere;background:#f0f4f3;border-radius:4px;padding:2px 5px}pre{background:#112d31;color:#d4ede8;border-radius:9px;padding:20px;overflow:auto;line-height:1.65;max-width:100%;tab-size:2}pre code{color:inherit;background:none;padding:0;overflow-wrap:normal;white-space:pre}.muted{font-size:13px;color:#687977}.filters{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin-top:20px}label{display:grid;gap:6px;font-size:12px;font-weight:650}input,select{width:100%;min-width:0;padding:11px 10px;border:1px solid #cad8d4;border-radius:7px;background:white;color:#20313d;font:13px system-ui}input:focus,select:focus{outline:2px solid #0b987a;outline-offset:2px}.endpoint{border:1px solid #dee8e4;border-radius:8px;margin:8px 0;overflow:hidden}.endpoint summary{list-style:none;display:flex;align-items:center;gap:12px;padding:14px;cursor:pointer;flex-wrap:wrap}.endpoint summary::-webkit-details-marker{display:none}.endpoint summary::after{content:'+';margin-left:auto;color:#6c837b;font-size:20px}.endpoint[open] summary::after{content:'−'}.endpoint summary:hover{background:#f6faf8}.endpoint[open] summary{background:#f0f7f4;border-bottom:1px solid #dfe9e4}.endpoint summary code{background:none;padding:0;font-size:12px}.method{font:bold 10px/1.6 ui-monospace,monospace;padding:3px 6px;border-radius:4px;min-width:52px;text-align:center}.get{background:#e0f4ee;color:#076c53}.post{background:#e8efff;color:#2d59a2}.patch{background:#fff1d8;color:#8c5911}.delete{background:#fce8e8;color:#aa3b40}.endpoint-title{font-size:12px;color:#64796f}.access{font-size:10px;border:1px solid #d4dfda;padding:1px 5px;border-radius:4px}.endpoint-body{padding:10px 20px 20px}.endpoint[hidden]{display:none}footer{color:#79918a;font-size:12px;padding:0 8px}.print{display:block;background:none;border:1px solid #557d71;border-radius:6px;color:#c7e5d8;padding:9px 12px;margin-top:18px;cursor:pointer;font:12px system-ui}:focus-visible{outline:2px solid #1a9c7d;outline-offset:3px}@media(min-width:1500px){main{margin-right:auto}}@media(max-width:1000px){aside{width:210px;padding:24px 18px}main{margin-left:210px;padding:30px 24px}section{padding:25px}.endpoint-title{display:none}}@media(max-width:700px){aside{position:static;width:auto;padding:22px}nav{display:flex;overflow:auto;gap:4px;margin-top:18px}nav a{white-space:nowrap;font-size:12px}.side-note,.print{display:none}.subbrand{margin-bottom:12px}main{margin:0;padding:18px 12px}section{padding:22px 18px;border-radius:10px}h2{font-size:25px}.stats{gap:7px}.stats div{padding:10px}.stats b{font-size:27px}.stats span{font-size:10px}.filters{grid-template-columns:1fr 1fr}.filters label:first-child{grid-column:1/-1}.endpoint summary{gap:7px;padding:11px}.endpoint summary code{font-size:11px}.access{display:none}.endpoint-body{padding:8px 12px 16px}pre{padding:14px}th,td{padding:10px;min-width:90px}}@media print{aside,.filters,#result-count,#empty{display:none}main{margin:0;padding:0;max-width:none}section{box-shadow:none;border-radius:0;break-inside:auto}body{font-size:11px;background:white}h2{font-size:20px}pre{white-space:pre-wrap;background:#f2f4f3;color:#122e25}pre code{white-space:pre-wrap;overflow-wrap:anywhere}.endpoint-title{display:inline}.endpoint{break-inside:avoid}a{color:inherit}}[hidden]{display:none!important}.account-gate{margin-top:24px;border:1px solid #cadbd5;border-radius:10px;padding:20px;background:#f8fbfa}.account-gate h3{margin:0 0 6px}.account-form{display:flex;align-items:end;gap:12px;margin-top:16px}.account-form label{flex:1}.account-button{border:0;border-radius:7px;background:#087a67;color:#fff;padding:12px 16px;font:600 13px system-ui;cursor:pointer}.account-button:disabled{opacity:.6;cursor:wait}.account-error{color:#a22e2e}.account-actions{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:12px}.account-gate th,.account-gate td{font-size:13px}.account-gate td code{white-space:nowrap}@media(max-width:700px){.account-form{flex-direction:column;align-items:stretch}.account-actions{align-items:start;flex-direction:column}}@media print{#demo-accounts{display:none!important}}</style></head><body><aside><div class="brand">Sekolah<span>Lab</span></div><div class="subbrand">API untuk belajar & bereksperimen</div><span class="draft">API V1 · SESI 3</span><nav aria-label="Daftar isi"><a href="#overview">Ringkasan</a><a href="#updates">Pembaruan</a><a href="#rules">Perilaku API</a><a href="#auth">Autentikasi</a><a href="#endpoints">34 endpoint</a><a href="#queries">Query & pagination</a><a href="#schemas">Struktur data</a><a href="#mutations">Edit & hapus</a><a href="#responses">Response & error</a><a href="#examples">Contoh frontend</a><a href="#scope">Cakupan versi</a><a href="#sources">Referensi</a></nav><p class="side-note">Data fiktif. Tanpa database.<br>Data statis · perubahan simulasi.</p><button class="print" id="print">Cetak / simpan PDF</button></aside><main><section id="overview"><span class="eyebrow">SEKOLAHLAB / DOKUMENTASI API</span><h2>API sekolah, untuk belajar.</h2><p class="lead">Dokumentasi SekolahLab API. Mulai dari mengambil data, lalu berlatih autentikasi, validasi form, dan respons perubahan data.</p><div class="notice"><strong>34 endpoint telah diimplementasikan · belum dideploy online.</strong><br>Jalankan project lokal atau deploy ke Netlify untuk mencoba API. Login memerlukan JWT_SECRET. Contoh di halaman ini tidak mengirim request secara otomatis.</div><div class="stats"><div><b>34</b><span>endpoint tersedia</span></div><div><b>12</b><span>entitas data</span></div><div><b>0</b><span>database</span></div></div><p><span class="chip">Express</span> <span class="chip">Netlify Functions</span> <span class="chip">JSON statis</span> <span class="chip">Dokumentasi HTML</span></p><p>Halaman depan <code>/</code> menampilkan dokumentasi. Seluruh endpoint API memakai prefix <code>/api/v1</code>. Lokal: http://localhost:3000/api/v1. Domain deployment belum ditentukan.</p><pre><code>https://&lt;nama-site&gt;.netlify.app/api/v1</code></pre><p>Auth, baca data, dan edit/hapus simulasi sudah tersedia. Kelas/jurusan membantu filter dan relasi. Label prioritas pada mapping menunjukkan urutan pembelajaran.</p><div id="demo-accounts" class="account-gate"><h3>Akun untuk mencoba login</h3><p>Daftar 10 akun demo beserta password tersedia di sini. Masukkan password pembuka untuk melihatnya.</p><form id="accounts-unlock" class="account-form"><label for="accounts-password">Password pembuka<input id="accounts-password" type="password" autocomplete="off" maxlength="128" required placeholder="Masukkan password pembuka"></label><button id="accounts-open" class="account-button" type="submit">Buka daftar akun</button></form><p id="accounts-status" role="status" aria-live="polite"></p><div id="accounts-result" hidden><div class="account-actions"><strong id="accounts-count"></strong><button id="accounts-lock" type="button" class="account-button">Kunci kembali</button></div><div class="table-wrap"><table><caption class="muted">Akun fiktif untuk latihan. Gunakan email dan password berikut pada form login aplikasi Anda.</caption><thead><tr><th>Nama</th><th>Role</th><th>Email</th><th>Password</th></tr></thead><tbody id="accounts-rows"></tbody></table></div></div></div></section><section id="updates"><span class="eyebrow">PEMBARUAN · 8 DESEMBER 2026</span><h2>Yang baru: katalog produk dan chat.</h2><p class="lead">Sepuluh endpoint baru. Enam untuk latihan halaman katalog (daftar produk dengan gambar, harga, filter kategori, dan detail), empat untuk latihan aplikasi chat (daftar kontak, daftar percakapan, dan isi percakapan).</p><div class="table-wrap"><table><thead><tr><th>Endpoint</th><th>Isi data</th><th>Query khusus</th></tr></thead><tbody><tr><td><code>GET /menus</code><br><code>GET /menus/:id</code></td><td>Menu kafe: 10 minuman, 5 <code>coffee</code> dan 5 <code>non-coffee</code>.</td><td><code>type</code>, <code>temperature</code> (hot/iced), <code>is_available</code>; sort <code>price</code>.</td></tr><tr><td><code>GET /bakeries</code><br><code>GET /bakeries/:id</code></td><td>Cake &amp; bakery: 10 item, 5 <code>cake</code> dan 5 <code>bakery</code>.</td><td><code>type</code>, <code>unit</code> (slice/pcs/cup), <code>is_available</code>; sort <code>price</code>.</td></tr><tr><td><code>GET /comics</code><br><code>GET /comics/:id</code></td><td>Komik fiktif: 10 judul, 5 <code>manga</code> dan 5 <code>comic</code>.</td><td><code>type</code>, <code>genre</code>, <code>is_available</code>; sort <code>price</code>, <code>rating</code>, <code>published_year</code>.</td></tr><tr><td><code>GET /contacts</code><br><code>GET /contacts/:id</code></td><td>Kontak: 12 orang fiktif dengan avatar, status online/offline, dan terakhir dilihat.</td><td><code>status</code>, <code>is_favorite</code>; sort <code>name</code>.</td></tr><tr><td><code>GET /chats</code><br><code>GET /chats/:id</code></td><td>Percakapan: 10 chat dengan kartu kontak, pesan terakhir, dan jumlah belum dibaca. Detail memuat semua pesan.</td><td><code>is_pinned</code>, <code>is_muted</code>; default urut pesan terbaru; sort <code>unread_count</code>.</td></tr></tbody></table></div><ul><li>Setiap item memiliki harga dalam rupiah (<code>price</code> integer, <code>currency: "IDR"</code>), deskripsi, dan <code>image_url</code> berupa foto ilustrasi Unsplash.</li><li>Semua resource baru hanya baca. <code>PATCH</code> dan <code>DELETE</code> menghasilkan 405.</li><li>Chat dilihat dari sudut pandang satu pengguna demo. Pesan dengan <code>sender: "me"</code> adalah pesan sendiri; <code>sender: "contact"</code> adalah pesan lawan bicara. Dua kontak belum punya percakapan, untuk latihan alur "mulai chat baru".</li><li>Pencarian, pagination, sorting, dan format error sama seperti resource lain.</li><li>Judul, penulis, dan sinopsis komik bersifat fiktif. Sampulnya foto ilustrasi, bukan sampul komik asli.</li><li>Field lengkap ada di <a href="#schemas">Struktur data</a>; contoh respons ada di <a href="#endpoints">daftar endpoint</a> (grup Menu Kafe, Cake &amp; Bakery, Komik, dan Chat).</li><li>Total endpoint bertambah dari 24 menjadi 34, dan entitas data dari 7 menjadi 12.</li></ul><pre><code>/api/v1/menus?type=coffee&amp;sort=price&amp;order=asc
+/api/v1/bakeries?type=cake
+/api/v1/comics?type=manga&amp;genre=fantasy&amp;sort=rating&amp;order=desc
+/api/v1/contacts?sort=name
+/api/v1/chats
+/api/v1/chats/1</code></pre></section><section id="rules"><span class="eyebrow">KONTRAK V1</span><h2>Perilaku API.</h2><div class="table-wrap"><table><thead><tr><th>Area</th><th>Rancangan</th></tr></thead><tbody><tr><td>Baca data</td><td>Semua GET data sekolah bersifat publik. Semua nama, akun, dan profil adalah data fiktif.</td></tr><tr><td>Login</td><td>Akun demo tetap; token bertanda tangan berlaku 3.600 detik. GET /auth/me membutuhkan token.</td></tr><tr><td>Register</td><td>Validasi dan respons 201 saja. Akun tidak disimpan, tidak dapat digunakan login, tidak mengembalikan token.</td></tr><tr><td>Edit / hapus</td><td>Hanya admin. PATCH dan DELETE mengembalikan meta.simulation=true dan meta.persisted=false. GET berikutnya tidak berubah.</td></tr><tr><td>Logout</td><td>Frontend menghapus token. Tidak ada endpoint logout/revokasi pada v1; token tetap valid sampai kedaluwarsa.</td></tr><tr><td>Penyimpanan</td><td>Fixture JSON ikut deployment. Ubah fixture lalu deploy ulang untuk memperbarui data dasarnya.</td></tr><tr><td>Relasi</td><td>ID relasi eksplisit, tanpa join otomatis. Detail relasi diambil melalui endpoint lain.</td></tr><tr><td>CORS</td><td>Izinkan semua origin untuk API latihan, tanpa cookie/credentials. Izinkan Authorization, Content-Type dan GET/POST/PATCH/DELETE/OPTIONS.</td></tr><tr><td>Gambar</td><td>Siswa/guru hanya ilustrasi DiceBear dengan seed per ID. Gambar berita berupa URL HTTPS. Gambar berita memakai foto ilustrasi Unsplash (buku, komputer, dan lapangan basket), bukan dokumentasi kejadian nyata. Beberapa berita berbagi gambar. Menu kafe, cake &amp; bakery, dan komik masing-masing memakai satu foto ilustrasi Unsplash per item; sampul komik bukan sampul asli. Sumber foto tercantum pada bagian Referensi.</td></tr></tbody></table></div></section><section id="auth"><span class="eyebrow">KONTRAK V1</span><h2>Alur login dan akun demo.</h2><p>Tersedia 10 akun fiktif dengan tiga role: admin, teacher, dan student. <a href="#demo-accounts">Buka daftar akun di beranda</a> untuk melihat email dan password. Admin dapat mencoba edit/hapus; guru dan siswa dapat mengakses profil dan membaca data.</p><ol><li>Kirim email dan password ke <code>POST /api/v1/auth/login</code>.</li><li>Ambil <code>data.access_token</code> dari respons.</li><li>Kirim header berikut ke endpoint yang membutuhkan token.</li><li>Jika mendapat 401 karena token kedaluwarsa, login kembali. Refresh token belum masuk v1.</li></ol><pre><code>Authorization: Bearer &lt;access_token&gt;
 Content-Type: application/json</code></pre><p><strong>Setup lokal:</strong> jalankan <code>npm ci</code>, <code>npm run setup</code>, lalu <code>npm run dev</code>. Setup membuat .env dengan secret acak tanpa menimpa file yang sudah ada. Pada Netlify, atur JWT_SECRET minimal 32 karakter di environment variable Functions. Jika secret tidak ada atau terlalu pendek, login dan verifikasi token mengembalikan 503.</p><p>Register: <code>name</code> 2–100 karakter, email valid maksimal 254 karakter, password akun baru 8–72 karakter, dan <code>password_confirmation</code> harus sama. Email dinormalisasi menjadi lowercase dan dipangkas spasinya. Password tidak dipangkas. Nama dipangkas sebelum validasi. Email fixture yang sudah dipakai menghasilkan 409. Email baru yang sama bisa diregister ulang karena tidak disimpan.</p><p>Login: email valid dan password wajib terisi, maksimal 72 karakter. Kredensial salah selalu 401 dengan pesan umum. Field body yang tidak dikenali ditolak dengan 422. Role atau password hash tidak bisa diatur melalui register.</p></section><section id="endpoints"><span class="eyebrow">KONTRAK V1</span><h2>Mapping endpoint.</h2><p>Path di bawah sudah menyertakan <code>/api/v1</code>. Buka setiap baris untuk melihat body, contoh respons, akses, dan kode error.</p><div class="filters"><label>Cari endpoint<input id="search" type="search" placeholder="Cari siswa, /news, login…"></label><label>Prioritas<select id="phase"><option value="">Semua prioritas</option><option>Utama</option><option>Pendukung</option><option>Lanjutan</option></select></label><label>Metode<select id="method"><option value="">Semua metode</option><option>GET</option><option>POST</option><option>PATCH</option><option>DELETE</option></select></label></div><p id="result-count" class="muted" aria-live="polite">24 endpoint</p><div id="endpoint-list"><details class="endpoint" data-search="Auth Login dengan akun demo /api/v1/auth/login" data-method="POST" data-phase="Utama"><summary><span class="method post">POST</span><code>/api/v1/auth/login</code><span class="endpoint-title">Login dengan akun demo</span><span class="access">Publik</span></summary><div class="endpoint-body"><p><span class="chip">Utama</span> <span class="chip">Auth</span></p><p>Cocokkan email dan password dengan akun demo. Token ditandatangani backend; secret disimpan sebagai environment variable. Masa berlaku: 1 jam. Password tidak pernah dikembalikan. Jika JWT_SECRET belum dikonfigurasi, endpoint mengembalikan 503.</p><h4>Request body</h4><pre><code>{
   &quot;email&quot;: &quot;admin@sekolahlab.com&quot;,
   &quot;password&quot;: &quot;&lt;password-akun-demo&gt;&quot;
@@ -823,6 +828,1012 @@ Content-Type: application/json</code></pre><p><strong>Setup lokal:</strong> jala
     &quot;name&quot;: &quot;Rekayasa Perangkat Lunak&quot;,
     &quot;description&quot;: &quot;Program pembelajaran rekayasa perangkat lunak.&quot;
   }
+}</code></pre><p class="muted">Error yang mungkin: 400, 404, 500. Lihat tabel status dan aturan validasi.</p></div></details><details class="endpoint" data-search="Menu Kafe Daftar menu kafe /api/v1/menus" data-method="GET" data-phase="Utama"><summary><span class="method get">GET</span><code>/api/v1/menus</code><span class="endpoint-title">Daftar menu kafe</span><span class="access">Publik</span></summary><div class="endpoint-body"><p><span class="chip">Utama</span> <span class="chip">Menu Kafe</span></p><p>Daftar minuman beserta harga (IDR) dan foto. Cari pada name, description. Filter: type (coffee/non-coffee), temperature (hot/iced), is_available (true/false). Sorting diizinkan: id, name, price. Contoh: /menus?type=coffee&amp;sort=price&amp;order=asc.</p><h4>Request body</h4><p class="muted">Tidak ada body.</p><h4>Respons 200</h4><pre><code>{
+  &quot;success&quot;: true,
+  &quot;message&quot;: &quot;Data berhasil diambil.&quot;,
+  &quot;data&quot;: [
+    {
+      &quot;id&quot;: 1,
+      &quot;name&quot;: &quot;Espresso&quot;,
+      &quot;slug&quot;: &quot;espresso&quot;,
+      &quot;type&quot;: &quot;coffee&quot;,
+      &quot;description&quot;: &quot;Satu shot kopi pekat hasil ekstraksi mesin espresso, rasa kuat dengan crema di atasnya.&quot;,
+      &quot;price&quot;: 18000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;temperature&quot;: &quot;hot&quot;,
+      &quot;ingredients&quot;: [
+        &quot;espresso&quot;
+      ],
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1616388761741-a5936c6f61f6?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 2,
+      &quot;name&quot;: &quot;Cappuccino&quot;,
+      &quot;slug&quot;: &quot;cappuccino&quot;,
+      &quot;type&quot;: &quot;coffee&quot;,
+      &quot;description&quot;: &quot;Espresso dengan susu panas dan busa susu tebal, ditaburi bubuk kakao tipis.&quot;,
+      &quot;price&quot;: 28000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;temperature&quot;: &quot;hot&quot;,
+      &quot;ingredients&quot;: [
+        &quot;espresso&quot;,
+        &quot;susu segar&quot;,
+        &quot;busa susu&quot;,
+        &quot;bubuk kakao&quot;
+      ],
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1762402519375-a29d7971a761?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 3,
+      &quot;name&quot;: &quot;Caffe Latte&quot;,
+      &quot;slug&quot;: &quot;caffe-latte&quot;,
+      &quot;type&quot;: &quot;coffee&quot;,
+      &quot;description&quot;: &quot;Espresso dengan banyak susu panas dan lapisan busa tipis, disajikan dengan latte art.&quot;,
+      &quot;price&quot;: 30000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;temperature&quot;: &quot;hot&quot;,
+      &quot;ingredients&quot;: [
+        &quot;espresso&quot;,
+        &quot;susu segar&quot;
+      ],
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1512568400610-62da28bc8a13?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 4,
+      &quot;name&quot;: &quot;Americano&quot;,
+      &quot;slug&quot;: &quot;americano&quot;,
+      &quot;type&quot;: &quot;coffee&quot;,
+      &quot;description&quot;: &quot;Espresso yang dicampur air panas, kopi hitam ringan tanpa susu dan gula.&quot;,
+      &quot;price&quot;: 22000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;temperature&quot;: &quot;hot&quot;,
+      &quot;ingredients&quot;: [
+        &quot;espresso&quot;,
+        &quot;air panas&quot;
+      ],
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1784044085099-6a0a83af8745?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 5,
+      &quot;name&quot;: &quot;Iced Vanilla Latte&quot;,
+      &quot;slug&quot;: &quot;iced-vanilla-latte&quot;,
+      &quot;type&quot;: &quot;coffee&quot;,
+      &quot;description&quot;: &quot;Espresso, susu dingin, dan sirup vanila dengan es batu. Manis dan menyegarkan.&quot;,
+      &quot;price&quot;: 32000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;temperature&quot;: &quot;iced&quot;,
+      &quot;ingredients&quot;: [
+        &quot;espresso&quot;,
+        &quot;susu segar&quot;,
+        &quot;sirup vanila&quot;,
+        &quot;es batu&quot;
+      ],
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 6,
+      &quot;name&quot;: &quot;Matcha Latte&quot;,
+      &quot;slug&quot;: &quot;matcha-latte&quot;,
+      &quot;type&quot;: &quot;non-coffee&quot;,
+      &quot;description&quot;: &quot;Bubuk teh hijau matcha dengan susu panas, rasa earthy yang lembut.&quot;,
+      &quot;price&quot;: 32000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;temperature&quot;: &quot;hot&quot;,
+      &quot;ingredients&quot;: [
+        &quot;matcha&quot;,
+        &quot;susu segar&quot;,
+        &quot;gula cair&quot;
+      ],
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1766426910014-63a302fa137e?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 7,
+      &quot;name&quot;: &quot;Hot Chocolate&quot;,
+      &quot;slug&quot;: &quot;hot-chocolate&quot;,
+      &quot;type&quot;: &quot;non-coffee&quot;,
+      &quot;description&quot;: &quot;Cokelat leleh dengan susu panas, kental dan creamy.&quot;,
+      &quot;price&quot;: 27000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;temperature&quot;: &quot;hot&quot;,
+      &quot;ingredients&quot;: [
+        &quot;cokelat&quot;,
+        &quot;susu segar&quot;,
+        &quot;gula&quot;
+      ],
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1762411238451-b90dd1c74238?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 8,
+      &quot;name&quot;: &quot;Lime Iced Tea&quot;,
+      &quot;slug&quot;: &quot;lime-iced-tea&quot;,
+      &quot;type&quot;: &quot;non-coffee&quot;,
+      &quot;description&quot;: &quot;Teh seduh dingin dengan perasan jeruk nipis, daun mint, dan es batu.&quot;,
+      &quot;price&quot;: 20000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;temperature&quot;: &quot;iced&quot;,
+      &quot;ingredients&quot;: [
+        &quot;teh hitam&quot;,
+        &quot;jeruk nipis&quot;,
+        &quot;daun mint&quot;,
+        &quot;gula cair&quot;,
+        &quot;es batu&quot;
+      ],
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 9,
+      &quot;name&quot;: &quot;Strawberry Smoothie&quot;,
+      &quot;slug&quot;: &quot;strawberry-smoothie&quot;,
+      &quot;type&quot;: &quot;non-coffee&quot;,
+      &quot;description&quot;: &quot;Stroberi segar diblender dengan yogurt dan es, segar dan sedikit asam.&quot;,
+      &quot;price&quot;: 30000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;temperature&quot;: &quot;iced&quot;,
+      &quot;ingredients&quot;: [
+        &quot;stroberi&quot;,
+        &quot;yogurt&quot;,
+        &quot;madu&quot;,
+        &quot;es batu&quot;
+      ],
+      &quot;is_available&quot;: false,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1778449270573-9edadaba81e6?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 10,
+      &quot;name&quot;: &quot;Lemonade&quot;,
+      &quot;slug&quot;: &quot;lemonade&quot;,
+      &quot;type&quot;: &quot;non-coffee&quot;,
+      &quot;description&quot;: &quot;Perasan lemon segar dengan air dingin, gula cair, dan es batu.&quot;,
+      &quot;price&quot;: 22000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;temperature&quot;: &quot;iced&quot;,
+      &quot;ingredients&quot;: [
+        &quot;lemon&quot;,
+        &quot;air&quot;,
+        &quot;gula cair&quot;,
+        &quot;es batu&quot;
+      ],
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1623084921164-4a8c5c37a912?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+    }
+  ],
+  &quot;meta&quot;: {
+    &quot;page&quot;: 1,
+    &quot;limit&quot;: 10,
+    &quot;total&quot;: 10,
+    &quot;total_pages&quot;: 1
+  }
+}</code></pre><p class="muted">Error yang mungkin: 400, 500. Lihat tabel status dan aturan validasi.</p></div></details><details class="endpoint" data-search="Menu Kafe Detail menu kafe /api/v1/menus/:id" data-method="GET" data-phase="Utama"><summary><span class="method get">GET</span><code>/api/v1/menus/:id</code><span class="endpoint-title">Detail menu kafe</span><span class="access">Publik</span></summary><div class="endpoint-body"><p><span class="chip">Utama</span> <span class="chip">Menu Kafe</span></p><p>Detail satu minuman berdasarkan ID integer positif: tipe, deskripsi, harga, suhu penyajian, bahan, ketersediaan, dan foto. Data tidak ditemukan menghasilkan 404.</p><h4>Request body</h4><p class="muted">Tidak ada body.</p><h4>Respons 200</h4><pre><code>{
+  &quot;success&quot;: true,
+  &quot;message&quot;: &quot;Data berhasil diambil.&quot;,
+  &quot;data&quot;: {
+    &quot;id&quot;: 1,
+    &quot;name&quot;: &quot;Espresso&quot;,
+    &quot;slug&quot;: &quot;espresso&quot;,
+    &quot;type&quot;: &quot;coffee&quot;,
+    &quot;description&quot;: &quot;Satu shot kopi pekat hasil ekstraksi mesin espresso, rasa kuat dengan crema di atasnya.&quot;,
+    &quot;price&quot;: 18000,
+    &quot;currency&quot;: &quot;IDR&quot;,
+    &quot;temperature&quot;: &quot;hot&quot;,
+    &quot;ingredients&quot;: [
+      &quot;espresso&quot;
+    ],
+    &quot;is_available&quot;: true,
+    &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1616388761741-a5936c6f61f6?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+  }
+}</code></pre><p class="muted">Error yang mungkin: 400, 404, 500. Lihat tabel status dan aturan validasi.</p></div></details><details class="endpoint" data-search="Cake &amp; Bakery Daftar cake &amp; bakery /api/v1/bakeries" data-method="GET" data-phase="Utama"><summary><span class="method get">GET</span><code>/api/v1/bakeries</code><span class="endpoint-title">Daftar cake &amp; bakery</span><span class="access">Publik</span></summary><div class="endpoint-body"><p><span class="chip">Utama</span> <span class="chip">Cake &amp; Bakery</span></p><p>Daftar cake dan roti beserta harga (IDR) dan foto. Cari pada name, description. Filter: type (cake/bakery), unit (slice/pcs/cup), is_available (true/false). Sorting diizinkan: id, name, price. Contoh: /bakeries?type=cake&amp;sort=price&amp;order=asc.</p><h4>Request body</h4><p class="muted">Tidak ada body.</p><h4>Respons 200</h4><pre><code>{
+  &quot;success&quot;: true,
+  &quot;message&quot;: &quot;Data berhasil diambil.&quot;,
+  &quot;data&quot;: [
+    {
+      &quot;id&quot;: 1,
+      &quot;name&quot;: &quot;Blueberry Cheesecake&quot;,
+      &quot;slug&quot;: &quot;blueberry-cheesecake&quot;,
+      &quot;type&quot;: &quot;cake&quot;,
+      &quot;description&quot;: &quot;Cheesecake lembut dengan dasar biskuit renyah dan topping blueberry segar.&quot;,
+      &quot;price&quot;: 38000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;unit&quot;: &quot;slice&quot;,
+      &quot;ingredients&quot;: [
+        &quot;keju krim&quot;,
+        &quot;biskuit&quot;,
+        &quot;mentega&quot;,
+        &quot;telur&quot;,
+        &quot;blueberry&quot;
+      ],
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1702925614886-50ad13c88d3f?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 2,
+      &quot;name&quot;: &quot;Chocolate Fudge Cake&quot;,
+      &quot;slug&quot;: &quot;chocolate-fudge-cake&quot;,
+      &quot;type&quot;: &quot;cake&quot;,
+      &quot;description&quot;: &quot;Kue cokelat berlapis dengan krim fudge cokelat, padat dan moist.&quot;,
+      &quot;price&quot;: 35000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;unit&quot;: &quot;slice&quot;,
+      &quot;ingredients&quot;: [
+        &quot;cokelat&quot;,
+        &quot;tepung terigu&quot;,
+        &quot;telur&quot;,
+        &quot;mentega&quot;,
+        &quot;gula&quot;
+      ],
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 3,
+      &quot;name&quot;: &quot;Red Velvet Cake&quot;,
+      &quot;slug&quot;: &quot;red-velvet-cake&quot;,
+      &quot;type&quot;: &quot;cake&quot;,
+      &quot;description&quot;: &quot;Kue red velvet berlapis cream cheese frosting, lembut dengan rasa kakao ringan.&quot;,
+      &quot;price&quot;: 36000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;unit&quot;: &quot;slice&quot;,
+      &quot;ingredients&quot;: [
+        &quot;tepung terigu&quot;,
+        &quot;kakao&quot;,
+        &quot;buttermilk&quot;,
+        &quot;keju krim&quot;,
+        &quot;gula&quot;
+      ],
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1560172797-c656dbab1a39?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 4,
+      &quot;name&quot;: &quot;Tiramisu&quot;,
+      &quot;slug&quot;: &quot;tiramisu&quot;,
+      &quot;type&quot;: &quot;cake&quot;,
+      &quot;description&quot;: &quot;Lapisan savoiardi yang direndam espresso dan krim mascarpone, ditaburi bubuk kakao.&quot;,
+      &quot;price&quot;: 40000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;unit&quot;: &quot;cup&quot;,
+      &quot;ingredients&quot;: [
+        &quot;savoiardi&quot;,
+        &quot;espresso&quot;,
+        &quot;mascarpone&quot;,
+        &quot;telur&quot;,
+        &quot;bubuk kakao&quot;
+      ],
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1766232333746-b0a2697d6d0d?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 5,
+      &quot;name&quot;: &quot;Carrot Cake&quot;,
+      &quot;slug&quot;: &quot;carrot-cake&quot;,
+      &quot;type&quot;: &quot;cake&quot;,
+      &quot;description&quot;: &quot;Kue wortel berempah dengan cream cheese frosting dan taburan kacang pecan.&quot;,
+      &quot;price&quot;: 34000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;unit&quot;: &quot;slice&quot;,
+      &quot;ingredients&quot;: [
+        &quot;wortel&quot;,
+        &quot;tepung terigu&quot;,
+        &quot;kayu manis&quot;,
+        &quot;keju krim&quot;,
+        &quot;kacang pecan&quot;
+      ],
+      &quot;is_available&quot;: false,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1790410971452-99a937a24995?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 6,
+      &quot;name&quot;: &quot;Butter Croissant&quot;,
+      &quot;slug&quot;: &quot;butter-croissant&quot;,
+      &quot;type&quot;: &quot;bakery&quot;,
+      &quot;description&quot;: &quot;Croissant berlapis-lapis dengan mentega, renyah di luar dan lembut di dalam.&quot;,
+      &quot;price&quot;: 25000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;unit&quot;: &quot;pcs&quot;,
+      &quot;ingredients&quot;: [
+        &quot;tepung terigu&quot;,
+        &quot;mentega&quot;,
+        &quot;ragi&quot;,
+        &quot;susu&quot;,
+        &quot;gula&quot;
+      ],
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1681218079567-35aef7c8e7e4?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 7,
+      &quot;name&quot;: &quot;Cinnamon Roll&quot;,
+      &quot;slug&quot;: &quot;cinnamon-roll&quot;,
+      &quot;type&quot;: &quot;bakery&quot;,
+      &quot;description&quot;: &quot;Roti gulung kayu manis dengan glaze gula manis dan ceri di atasnya.&quot;,
+      &quot;price&quot;: 27000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;unit&quot;: &quot;pcs&quot;,
+      &quot;ingredients&quot;: [
+        &quot;tepung terigu&quot;,
+        &quot;kayu manis&quot;,
+        &quot;gula palem&quot;,
+        &quot;mentega&quot;,
+        &quot;gula halus&quot;
+      ],
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1786052596281-63149bee7ad5?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 8,
+      &quot;name&quot;: &quot;Blueberry Muffin&quot;,
+      &quot;slug&quot;: &quot;blueberry-muffin&quot;,
+      &quot;type&quot;: &quot;bakery&quot;,
+      &quot;description&quot;: &quot;Muffin lembut dengan blueberry utuh dan taburan gula di atasnya.&quot;,
+      &quot;price&quot;: 22000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;unit&quot;: &quot;pcs&quot;,
+      &quot;ingredients&quot;: [
+        &quot;tepung terigu&quot;,
+        &quot;blueberry&quot;,
+        &quot;telur&quot;,
+        &quot;susu&quot;,
+        &quot;gula&quot;
+      ],
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1767634480773-37e4b962fa1d?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 9,
+      &quot;name&quot;: &quot;Strawberry Sprinkle Donut&quot;,
+      &quot;slug&quot;: &quot;strawberry-sprinkle-donut&quot;,
+      &quot;type&quot;: &quot;bakery&quot;,
+      &quot;description&quot;: &quot;Donat empuk berlapis glaze stroberi dengan taburan sprinkle warna-warni.&quot;,
+      &quot;price&quot;: 15000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;unit&quot;: &quot;pcs&quot;,
+      &quot;ingredients&quot;: [
+        &quot;tepung terigu&quot;,
+        &quot;ragi&quot;,
+        &quot;glaze stroberi&quot;,
+        &quot;sprinkle&quot;,
+        &quot;gula&quot;
+      ],
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1783171375542-444b30048e52?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 10,
+      &quot;name&quot;: &quot;Banana Bread&quot;,
+      &quot;slug&quot;: &quot;banana-bread&quot;,
+      &quot;type&quot;: &quot;bakery&quot;,
+      &quot;description&quot;: &quot;Roti pisang lembut dengan irisan pisang karamel dan siraman glaze.&quot;,
+      &quot;price&quot;: 24000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;unit&quot;: &quot;slice&quot;,
+      &quot;ingredients&quot;: [
+        &quot;pisang&quot;,
+        &quot;tepung terigu&quot;,
+        &quot;telur&quot;,
+        &quot;mentega&quot;,
+        &quot;gula palem&quot;
+      ],
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1675712841671-cbcbe2c84103?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+    }
+  ],
+  &quot;meta&quot;: {
+    &quot;page&quot;: 1,
+    &quot;limit&quot;: 10,
+    &quot;total&quot;: 10,
+    &quot;total_pages&quot;: 1
+  }
+}</code></pre><p class="muted">Error yang mungkin: 400, 500. Lihat tabel status dan aturan validasi.</p></div></details><details class="endpoint" data-search="Cake &amp; Bakery Detail cake &amp; bakery /api/v1/bakeries/:id" data-method="GET" data-phase="Utama"><summary><span class="method get">GET</span><code>/api/v1/bakeries/:id</code><span class="endpoint-title">Detail cake &amp; bakery</span><span class="access">Publik</span></summary><div class="endpoint-body"><p><span class="chip">Utama</span> <span class="chip">Cake &amp; Bakery</span></p><p>Detail satu item berdasarkan ID integer positif: tipe, deskripsi, harga, satuan, bahan, ketersediaan, dan foto. Data tidak ditemukan menghasilkan 404.</p><h4>Request body</h4><p class="muted">Tidak ada body.</p><h4>Respons 200</h4><pre><code>{
+  &quot;success&quot;: true,
+  &quot;message&quot;: &quot;Data berhasil diambil.&quot;,
+  &quot;data&quot;: {
+    &quot;id&quot;: 1,
+    &quot;name&quot;: &quot;Blueberry Cheesecake&quot;,
+    &quot;slug&quot;: &quot;blueberry-cheesecake&quot;,
+    &quot;type&quot;: &quot;cake&quot;,
+    &quot;description&quot;: &quot;Cheesecake lembut dengan dasar biskuit renyah dan topping blueberry segar.&quot;,
+    &quot;price&quot;: 38000,
+    &quot;currency&quot;: &quot;IDR&quot;,
+    &quot;unit&quot;: &quot;slice&quot;,
+    &quot;ingredients&quot;: [
+      &quot;keju krim&quot;,
+      &quot;biskuit&quot;,
+      &quot;mentega&quot;,
+      &quot;telur&quot;,
+      &quot;blueberry&quot;
+    ],
+    &quot;is_available&quot;: true,
+    &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1702925614886-50ad13c88d3f?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=80&quot;
+  }
+}</code></pre><p class="muted">Error yang mungkin: 400, 404, 500. Lihat tabel status dan aturan validasi.</p></div></details><details class="endpoint" data-search="Komik Daftar komik /api/v1/comics" data-method="GET" data-phase="Utama"><summary><span class="method get">GET</span><code>/api/v1/comics</code><span class="endpoint-title">Daftar komik</span><span class="access">Publik</span></summary><div class="endpoint-body"><p><span class="chip">Utama</span> <span class="chip">Komik</span></p><p>Daftar komik fiktif beserta harga (IDR) dan gambar sampul ilustrasi. Cari pada title, author. Filter: type (manga/comic), genre (action/adventure/fantasy/mystery/slice-of-life), is_available (true/false). Sorting diizinkan: id, title, price, published_year, rating. Contoh: /comics?type=manga&amp;sort=rating&amp;order=desc.</p><h4>Request body</h4><p class="muted">Tidak ada body.</p><h4>Respons 200</h4><pre><code>{
+  &quot;success&quot;: true,
+  &quot;message&quot;: &quot;Data berhasil diambil.&quot;,
+  &quot;data&quot;: [
+    {
+      &quot;id&quot;: 1,
+      &quot;title&quot;: &quot;Gerbang Danau Merah&quot;,
+      &quot;slug&quot;: &quot;gerbang-danau-merah&quot;,
+      &quot;type&quot;: &quot;manga&quot;,
+      &quot;genre&quot;: &quot;fantasy&quot;,
+      &quot;author&quot;: &quot;Sora Hanabira&quot;,
+      &quot;synopsis&quot;: &quot;Seorang gadis menemukan gerbang torii di tengah danau yang hanya muncul saat kabut turun, dan membawanya ke dunia roh.&quot;,
+      &quot;price&quot;: 45000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;pages&quot;: 192,
+      &quot;published_year&quot;: 2023,
+      &quot;rating&quot;: 4.6,
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1492571350019-22de08371fd3?auto=format&amp;fit=crop&amp;w=600&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 2,
+      &quot;title&quot;: &quot;Naga Kembar Kuil Senja&quot;,
+      &quot;slug&quot;: &quot;naga-kembar-kuil-senja&quot;,
+      &quot;type&quot;: &quot;manga&quot;,
+      &quot;genre&quot;: &quot;action&quot;,
+      &quot;author&quot;: &quot;Ren Takigawa&quot;,
+      &quot;synopsis&quot;: &quot;Dua pendekar muda harus menyegel kembali sepasang naga yang terbangun dari lukisan kuil tua.&quot;,
+      &quot;price&quot;: 48000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;pages&quot;: 208,
+      &quot;published_year&quot;: 2024,
+      &quot;rating&quot;: 4.8,
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1723242017542-6273e0115435?auto=format&amp;fit=crop&amp;w=600&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 3,
+      &quot;title&quot;: &quot;Langit di Atas Fuji&quot;,
+      &quot;slug&quot;: &quot;langit-di-atas-fuji&quot;,
+      &quot;type&quot;: &quot;manga&quot;,
+      &quot;genre&quot;: &quot;slice-of-life&quot;,
+      &quot;author&quot;: &quot;Aiko Minase&quot;,
+      &quot;synopsis&quot;: &quot;Kisah tenang seorang fotografer muda yang pindah ke kota kecil di kaki gunung dan belajar mengenal tetangganya.&quot;,
+      &quot;price&quot;: 42000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;pages&quot;: 176,
+      &quot;published_year&quot;: 2022,
+      &quot;rating&quot;: 4.3,
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&amp;fit=crop&amp;w=600&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 4,
+      &quot;title&quot;: &quot;Pagoda Bulan Purnama&quot;,
+      &quot;slug&quot;: &quot;pagoda-bulan-purnama&quot;,
+      &quot;type&quot;: &quot;manga&quot;,
+      &quot;genre&quot;: &quot;mystery&quot;,
+      &quot;author&quot;: &quot;Kenji Asahara&quot;,
+      &quot;synopsis&quot;: &quot;Setiap bulan purnama, satu lonceng hilang dari pagoda kota. Seorang siswa SMA mencoba memecahkan teka-tekinya.&quot;,
+      &quot;price&quot;: 46000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;pages&quot;: 200,
+      &quot;published_year&quot;: 2025,
+      &quot;rating&quot;: 4.5,
+      &quot;is_available&quot;: false,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1684872305836-09407deaea40?auto=format&amp;fit=crop&amp;w=600&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 5,
+      &quot;title&quot;: &quot;Musafir Jalan Lama&quot;,
+      &quot;slug&quot;: &quot;musafir-jalan-lama&quot;,
+      &quot;type&quot;: &quot;manga&quot;,
+      &quot;genre&quot;: &quot;adventure&quot;,
+      &quot;author&quot;: &quot;Haru Shirakawa&quot;,
+      &quot;synopsis&quot;: &quot;Seorang pelukis keliling menempuh perjalanan panjang dari kota ke kota, mengumpulkan cerita di setiap persinggahan.&quot;,
+      &quot;price&quot;: 44000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;pages&quot;: 184,
+      &quot;published_year&quot;: 2021,
+      &quot;rating&quot;: 4.2,
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1585157603822-6ea06da9a49a?auto=format&amp;fit=crop&amp;w=600&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 6,
+      &quot;title&quot;: &quot;Detektif Lorong Hitam&quot;,
+      &quot;slug&quot;: &quot;detektif-lorong-hitam&quot;,
+      &quot;type&quot;: &quot;comic&quot;,
+      &quot;genre&quot;: &quot;mystery&quot;,
+      &quot;author&quot;: &quot;Bima Prasetya&quot;,
+      &quot;synopsis&quot;: &quot;Detektif swasta menyusuri gang-gang gelap kota untuk mengungkap jaringan pencuri lukisan.&quot;,
+      &quot;price&quot;: 55000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;pages&quot;: 96,
+      &quot;published_year&quot;: 2024,
+      &quot;rating&quot;: 4.4,
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1772571125357-a31883e24d3c?auto=format&amp;fit=crop&amp;w=600&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 7,
+      &quot;title&quot;: &quot;Penjaga Samudra&quot;,
+      &quot;slug&quot;: &quot;penjaga-samudra&quot;,
+      &quot;type&quot;: &quot;comic&quot;,
+      &quot;genre&quot;: &quot;fantasy&quot;,
+      &quot;author&quot;: &quot;Laras Wulandari&quot;,
+      &quot;synopsis&quot;: &quot;Seekor ikan raksasa penjaga laut kehilangan sisik ajaibnya, dan seorang anak nelayan berjanji menemukannya kembali.&quot;,
+      &quot;price&quot;: 52000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;pages&quot;: 88,
+      &quot;published_year&quot;: 2023,
+      &quot;rating&quot;: 4.7,
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1763748999122-50b96fee064a?auto=format&amp;fit=crop&amp;w=600&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 8,
+      &quot;title&quot;: &quot;Penjelajah Tiga Puncak&quot;,
+      &quot;slug&quot;: &quot;penjelajah-tiga-puncak&quot;,
+      &quot;type&quot;: &quot;comic&quot;,
+      &quot;genre&quot;: &quot;adventure&quot;,
+      &quot;author&quot;: &quot;Dimas Arya&quot;,
+      &quot;synopsis&quot;: &quot;Tiga sahabat mendaki tiga gunung misterius untuk mencari peta kuno yang terbagi menjadi tiga bagian.&quot;,
+      &quot;price&quot;: 50000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;pages&quot;: 104,
+      &quot;published_year&quot;: 2022,
+      &quot;rating&quot;: 4.1,
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1614556859483-88c323e4aa01?auto=format&amp;fit=crop&amp;w=600&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 9,
+      &quot;title&quot;: &quot;Buku Sketsa Raka&quot;,
+      &quot;slug&quot;: &quot;buku-sketsa-raka&quot;,
+      &quot;type&quot;: &quot;comic&quot;,
+      &quot;genre&quot;: &quot;slice-of-life&quot;,
+      &quot;author&quot;: &quot;Nadia Kirana&quot;,
+      &quot;synopsis&quot;: &quot;Raka, siswa pendiam, menuangkan kehidupan sekolahnya ke dalam buku sketsa yang suatu hari ditemukan teman sekelasnya.&quot;,
+      &quot;price&quot;: 48000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;pages&quot;: 80,
+      &quot;published_year&quot;: 2025,
+      &quot;rating&quot;: 4.6,
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1567333860476-cd5fff1d92f8?auto=format&amp;fit=crop&amp;w=600&amp;h=800&amp;q=80&quot;
+    },
+    {
+      &quot;id&quot;: 10,
+      &quot;title&quot;: &quot;Ratu Bulan Spiral&quot;,
+      &quot;slug&quot;: &quot;ratu-bulan-spiral&quot;,
+      &quot;type&quot;: &quot;comic&quot;,
+      &quot;genre&quot;: &quot;action&quot;,
+      &quot;author&quot;: &quot;Yoga Saputra&quot;,
+      &quot;synopsis&quot;: &quot;Ratu dari kerajaan di bulan turun ke bumi untuk menghentikan pasukan bayangan yang mencuri cahaya bintang.&quot;,
+      &quot;price&quot;: 56000,
+      &quot;currency&quot;: &quot;IDR&quot;,
+      &quot;pages&quot;: 112,
+      &quot;published_year&quot;: 2026,
+      &quot;rating&quot;: 4,
+      &quot;is_available&quot;: true,
+      &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1789822348533-7fd5bbd72051?auto=format&amp;fit=crop&amp;w=600&amp;h=800&amp;q=80&quot;
+    }
+  ],
+  &quot;meta&quot;: {
+    &quot;page&quot;: 1,
+    &quot;limit&quot;: 10,
+    &quot;total&quot;: 10,
+    &quot;total_pages&quot;: 1
+  }
+}</code></pre><p class="muted">Error yang mungkin: 400, 500. Lihat tabel status dan aturan validasi.</p></div></details><details class="endpoint" data-search="Komik Detail komik /api/v1/comics/:id" data-method="GET" data-phase="Utama"><summary><span class="method get">GET</span><code>/api/v1/comics/:id</code><span class="endpoint-title">Detail komik</span><span class="access">Publik</span></summary><div class="endpoint-body"><p><span class="chip">Utama</span> <span class="chip">Komik</span></p><p>Detail satu komik berdasarkan ID integer positif: tipe, genre, penulis, sinopsis, harga, jumlah halaman, tahun terbit, rating, ketersediaan, dan sampul. Data tidak ditemukan menghasilkan 404.</p><h4>Request body</h4><p class="muted">Tidak ada body.</p><h4>Respons 200</h4><pre><code>{
+  &quot;success&quot;: true,
+  &quot;message&quot;: &quot;Data berhasil diambil.&quot;,
+  &quot;data&quot;: {
+    &quot;id&quot;: 1,
+    &quot;title&quot;: &quot;Gerbang Danau Merah&quot;,
+    &quot;slug&quot;: &quot;gerbang-danau-merah&quot;,
+    &quot;type&quot;: &quot;manga&quot;,
+    &quot;genre&quot;: &quot;fantasy&quot;,
+    &quot;author&quot;: &quot;Sora Hanabira&quot;,
+    &quot;synopsis&quot;: &quot;Seorang gadis menemukan gerbang torii di tengah danau yang hanya muncul saat kabut turun, dan membawanya ke dunia roh.&quot;,
+    &quot;price&quot;: 45000,
+    &quot;currency&quot;: &quot;IDR&quot;,
+    &quot;pages&quot;: 192,
+    &quot;published_year&quot;: 2023,
+    &quot;rating&quot;: 4.6,
+    &quot;is_available&quot;: true,
+    &quot;image_url&quot;: &quot;https://images.unsplash.com/photo-1492571350019-22de08371fd3?auto=format&amp;fit=crop&amp;w=600&amp;h=800&amp;q=80&quot;
+  }
+}</code></pre><p class="muted">Error yang mungkin: 400, 404, 500. Lihat tabel status dan aturan validasi.</p></div></details><details class="endpoint" data-search="Chat Daftar kontak /api/v1/contacts" data-method="GET" data-phase="Utama"><summary><span class="method get">GET</span><code>/api/v1/contacts</code><span class="endpoint-title">Daftar kontak</span><span class="access">Publik</span></summary><div class="endpoint-body"><p><span class="chip">Utama</span> <span class="chip">Chat</span></p><p>Daftar kontak untuk halaman kontak aplikasi chat. Cari pada name, phone. Filter: status (online/offline), is_favorite (true/false). Sorting diizinkan: id, name. Contoh: /contacts?sort=name&amp;order=asc.</p><h4>Request body</h4><p class="muted">Tidak ada body.</p><h4>Respons 200</h4><pre><code>{
+  &quot;success&quot;: true,
+  &quot;message&quot;: &quot;Data berhasil diambil.&quot;,
+  &quot;data&quot;: [
+    {
+      &quot;id&quot;: 1,
+      &quot;name&quot;: &quot;Rizal Fadillah&quot;,
+      &quot;phone&quot;: &quot;+62 812-0000-0001&quot;,
+      &quot;about&quot;: &quot;Teman sekelas XI RPL 1. Suka ngoding dan main futsal.&quot;,
+      &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-001&quot;,
+      &quot;status&quot;: &quot;online&quot;,
+      &quot;last_seen_at&quot;: null,
+      &quot;is_favorite&quot;: true
+    },
+    {
+      &quot;id&quot;: 2,
+      &quot;name&quot;: &quot;Salsabila Nur&quot;,
+      &quot;phone&quot;: &quot;+62 812-0000-0002&quot;,
+      &quot;about&quot;: &quot;Sekretaris kelas. Catatan lengkap ada di aku 📒&quot;,
+      &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-002&quot;,
+      &quot;status&quot;: &quot;offline&quot;,
+      &quot;last_seen_at&quot;: &quot;2026-12-07T20:15:00Z&quot;,
+      &quot;is_favorite&quot;: true
+    },
+    {
+      &quot;id&quot;: 3,
+      &quot;name&quot;: &quot;Bu Ratih Kusuma&quot;,
+      &quot;phone&quot;: &quot;+62 812-0000-0003&quot;,
+      &quot;about&quot;: &quot;Guru Bahasa Indonesia. Pesan dibalas pada jam kerja.&quot;,
+      &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-003&quot;,
+      &quot;status&quot;: &quot;offline&quot;,
+      &quot;last_seen_at&quot;: &quot;2026-12-08T07:45:00Z&quot;,
+      &quot;is_favorite&quot;: false
+    },
+    {
+      &quot;id&quot;: 4,
+      &quot;name&quot;: &quot;Fikri Hamdani&quot;,
+      &quot;phone&quot;: &quot;+62 812-0000-0004&quot;,
+      &quot;about&quot;: &quot;Kapten tim futsal sekolah ⚽&quot;,
+      &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-004&quot;,
+      &quot;status&quot;: &quot;offline&quot;,
+      &quot;last_seen_at&quot;: &quot;2026-12-07T16:00:00Z&quot;,
+      &quot;is_favorite&quot;: false
+    },
+    {
+      &quot;id&quot;: 5,
+      &quot;name&quot;: &quot;Indah Permatasari&quot;,
+      &quot;phone&quot;: &quot;+62 812-0000-0005&quot;,
+      &quot;about&quot;: &quot;Ketua OSIS 2026/2027.&quot;,
+      &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-005&quot;,
+      &quot;status&quot;: &quot;online&quot;,
+      &quot;last_seen_at&quot;: null,
+      &quot;is_favorite&quot;: true
+    },
+    {
+      &quot;id&quot;: 6,
+      &quot;name&quot;: &quot;Kevin Tanoto&quot;,
+      &quot;phone&quot;: &quot;+62 812-0000-0006&quot;,
+      &quot;about&quot;: &quot;Teman sebangku. Sering lupa bawa charger.&quot;,
+      &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-006&quot;,
+      &quot;status&quot;: &quot;online&quot;,
+      &quot;last_seen_at&quot;: null,
+      &quot;is_favorite&quot;: false
+    },
+    {
+      &quot;id&quot;: 7,
+      &quot;name&quot;: &quot;Melati Anggun&quot;,
+      &quot;phone&quot;: &quot;+62 812-0000-0007&quot;,
+      &quot;about&quot;: &quot;Petugas perpustakaan siswa 📚&quot;,
+      &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-007&quot;,
+      &quot;status&quot;: &quot;offline&quot;,
+      &quot;last_seen_at&quot;: &quot;2026-12-04T17:00:00Z&quot;,
+      &quot;is_favorite&quot;: false
+    },
+    {
+      &quot;id&quot;: 8,
+      &quot;name&quot;: &quot;Pak Hendra Gunawan&quot;,
+      &quot;phone&quot;: &quot;+62 812-0000-0008&quot;,
+      &quot;about&quot;: &quot;Guru Produktif RPL dan pengelola lab komputer.&quot;,
+      &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-008&quot;,
+      &quot;status&quot;: &quot;offline&quot;,
+      &quot;last_seen_at&quot;: &quot;2026-12-05T09:00:00Z&quot;,
+      &quot;is_favorite&quot;: false
+    },
+    {
+      &quot;id&quot;: 9,
+      &quot;name&quot;: &quot;Anisa Febrianti&quot;,
+      &quot;phone&quot;: &quot;+62 812-0000-0009&quot;,
+      &quot;about&quot;: &quot;Anggota ekskul paduan suara 🎶&quot;,
+      &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-009&quot;,
+      &quot;status&quot;: &quot;offline&quot;,
+      &quot;last_seen_at&quot;: &quot;2026-12-03T21:30:00Z&quot;,
+      &quot;is_favorite&quot;: false
+    },
+    {
+      &quot;id&quot;: 10,
+      &quot;name&quot;: &quot;Bayu Samudra&quot;,
+      &quot;phone&quot;: &quot;+62 812-0000-0010&quot;,
+      &quot;about&quot;: &quot;Tim lomba web design.&quot;,
+      &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-010&quot;,
+      &quot;status&quot;: &quot;offline&quot;,
+      &quot;last_seen_at&quot;: &quot;2026-12-01T11:00:00Z&quot;,
+      &quot;is_favorite&quot;: false
+    }
+  ],
+  &quot;meta&quot;: {
+    &quot;page&quot;: 1,
+    &quot;limit&quot;: 10,
+    &quot;total&quot;: 12,
+    &quot;total_pages&quot;: 2
+  }
+}</code></pre><p class="muted">Error yang mungkin: 400, 500. Lihat tabel status dan aturan validasi.</p></div></details><details class="endpoint" data-search="Chat Detail kontak /api/v1/contacts/:id" data-method="GET" data-phase="Utama"><summary><span class="method get">GET</span><code>/api/v1/contacts/:id</code><span class="endpoint-title">Detail kontak</span><span class="access">Publik</span></summary><div class="endpoint-body"><p><span class="chip">Utama</span> <span class="chip">Chat</span></p><p>Profil satu kontak berdasarkan ID integer positif: nomor, status, terakhir dilihat, bio, dan avatar. Data tidak ditemukan menghasilkan 404.</p><h4>Request body</h4><p class="muted">Tidak ada body.</p><h4>Respons 200</h4><pre><code>{
+  &quot;success&quot;: true,
+  &quot;message&quot;: &quot;Data berhasil diambil.&quot;,
+  &quot;data&quot;: {
+    &quot;id&quot;: 1,
+    &quot;name&quot;: &quot;Rizal Fadillah&quot;,
+    &quot;phone&quot;: &quot;+62 812-0000-0001&quot;,
+    &quot;about&quot;: &quot;Teman sekelas XI RPL 1. Suka ngoding dan main futsal.&quot;,
+    &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-001&quot;,
+    &quot;status&quot;: &quot;online&quot;,
+    &quot;last_seen_at&quot;: null,
+    &quot;is_favorite&quot;: true
+  }
+}</code></pre><p class="muted">Error yang mungkin: 400, 404, 500. Lihat tabel status dan aturan validasi.</p></div></details><details class="endpoint" data-search="Chat Daftar percakapan /api/v1/chats" data-method="GET" data-phase="Utama"><summary><span class="method get">GET</span><code>/api/v1/chats</code><span class="endpoint-title">Daftar percakapan</span><span class="access">Publik</span></summary><div class="endpoint-body"><p><span class="chip">Utama</span> <span class="chip">Chat</span></p><p>Daftar percakapan untuk halaman chat, dilihat dari sudut pandang satu pengguna demo. Setiap item memuat kartu kontak, pesan terakhir, dan unread_count; tanpa isi pesan lengkap. Default diurutkan dari pesan terbaru (updated_at desc). Cari pada nama kontak dan teks pesan terakhir. Filter: is_pinned, is_muted (true/false). Sorting diizinkan: id, updated_at, unread_count.</p><h4>Request body</h4><p class="muted">Tidak ada body.</p><h4>Respons 200</h4><pre><code>{
+  &quot;success&quot;: true,
+  &quot;message&quot;: &quot;Data berhasil diambil.&quot;,
+  &quot;data&quot;: [
+    {
+      &quot;id&quot;: 7,
+      &quot;contact&quot;: {
+        &quot;id&quot;: 6,
+        &quot;name&quot;: &quot;Kevin Tanoto&quot;,
+        &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-006&quot;,
+        &quot;status&quot;: &quot;online&quot;
+      },
+      &quot;last_message&quot;: {
+        &quot;id&quot;: 26,
+        &quot;sender&quot;: &quot;contact&quot;,
+        &quot;text&quot;: &quot;Besok aku balikin pas jam istirahat ya&quot;,
+        &quot;sent_at&quot;: &quot;2026-12-08T10:02:00Z&quot;,
+        &quot;is_read&quot;: false
+      },
+      &quot;unread_count&quot;: 1,
+      &quot;is_pinned&quot;: false,
+      &quot;is_muted&quot;: false,
+      &quot;updated_at&quot;: &quot;2026-12-08T10:02:00Z&quot;
+    },
+    {
+      &quot;id&quot;: 1,
+      &quot;contact&quot;: {
+        &quot;id&quot;: 1,
+        &quot;name&quot;: &quot;Rizal Fadillah&quot;,
+        &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-001&quot;,
+        &quot;status&quot;: &quot;online&quot;
+      },
+      &quot;last_message&quot;: {
+        &quot;id&quot;: 5,
+        &quot;sender&quot;: &quot;contact&quot;,
+        &quot;text&quot;: &quot;Deadline Jumat jam 12 siang ya, jangan lupa 🙏&quot;,
+        &quot;sent_at&quot;: &quot;2026-12-08T09:15:00Z&quot;,
+        &quot;is_read&quot;: false
+      },
+      &quot;unread_count&quot;: 2,
+      &quot;is_pinned&quot;: false,
+      &quot;is_muted&quot;: false,
+      &quot;updated_at&quot;: &quot;2026-12-08T09:15:00Z&quot;
+    },
+    {
+      &quot;id&quot;: 2,
+      &quot;contact&quot;: {
+        &quot;id&quot;: 3,
+        &quot;name&quot;: &quot;Bu Ratih Kusuma&quot;,
+        &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-003&quot;,
+        &quot;status&quot;: &quot;offline&quot;
+      },
+      &quot;last_message&quot;: {
+        &quot;id&quot;: 9,
+        &quot;sender&quot;: &quot;me&quot;,
+        &quot;text&quot;: &quot;Siap, terima kasih Bu 🙏&quot;,
+        &quot;sent_at&quot;: &quot;2026-12-08T07:30:00Z&quot;,
+        &quot;is_read&quot;: true
+      },
+      &quot;unread_count&quot;: 0,
+      &quot;is_pinned&quot;: true,
+      &quot;is_muted&quot;: false,
+      &quot;updated_at&quot;: &quot;2026-12-08T07:30:00Z&quot;
+    },
+    {
+      &quot;id&quot;: 3,
+      &quot;contact&quot;: {
+        &quot;id&quot;: 2,
+        &quot;name&quot;: &quot;Salsabila Nur&quot;,
+        &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-002&quot;,
+        &quot;status&quot;: &quot;offline&quot;
+      },
+      &quot;last_message&quot;: {
+        &quot;id&quot;: 13,
+        &quot;sender&quot;: &quot;contact&quot;,
+        &quot;text&quot;: &quot;Udah aku kirim ke email kamu. Cek ya&quot;,
+        &quot;sent_at&quot;: &quot;2026-12-07T20:10:00Z&quot;,
+        &quot;is_read&quot;: false
+      },
+      &quot;unread_count&quot;: 1,
+      &quot;is_pinned&quot;: false,
+      &quot;is_muted&quot;: false,
+      &quot;updated_at&quot;: &quot;2026-12-07T20:10:00Z&quot;
+    },
+    {
+      &quot;id&quot;: 4,
+      &quot;contact&quot;: {
+        &quot;id&quot;: 4,
+        &quot;name&quot;: &quot;Fikri Hamdani&quot;,
+        &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-004&quot;,
+        &quot;status&quot;: &quot;offline&quot;
+      },
+      &quot;last_message&quot;: {
+        &quot;id&quot;: 16,
+        &quot;sender&quot;: &quot;contact&quot;,
+        &quot;text&quot;: &quot;Jangan lupa bawa sepatu futsal sendiri&quot;,
+        &quot;sent_at&quot;: &quot;2026-12-07T15:45:00Z&quot;,
+        &quot;is_read&quot;: false
+      },
+      &quot;unread_count&quot;: 3,
+      &quot;is_pinned&quot;: false,
+      &quot;is_muted&quot;: true,
+      &quot;updated_at&quot;: &quot;2026-12-07T15:45:00Z&quot;
+    },
+    {
+      &quot;id&quot;: 5,
+      &quot;contact&quot;: {
+        &quot;id&quot;: 5,
+        &quot;name&quot;: &quot;Indah Permatasari&quot;,
+        &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-005&quot;,
+        &quot;status&quot;: &quot;online&quot;
+      },
+      &quot;last_message&quot;: {
+        &quot;id&quot;: 19,
+        &quot;sender&quot;: &quot;me&quot;,
+        &quot;text&quot;: &quot;Oke, laporannya sudah aku print. Sampai ketemu besok&quot;,
+        &quot;sent_at&quot;: &quot;2026-12-06T12:00:00Z&quot;,
+        &quot;is_read&quot;: false
+      },
+      &quot;unread_count&quot;: 0,
+      &quot;is_pinned&quot;: false,
+      &quot;is_muted&quot;: false,
+      &quot;updated_at&quot;: &quot;2026-12-06T12:00:00Z&quot;
+    },
+    {
+      &quot;id&quot;: 6,
+      &quot;contact&quot;: {
+        &quot;id&quot;: 8,
+        &quot;name&quot;: &quot;Pak Hendra Gunawan&quot;,
+        &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-008&quot;,
+        &quot;status&quot;: &quot;offline&quot;
+      },
+      &quot;last_message&quot;: {
+        &quot;id&quot;: 23,
+        &quot;sender&quot;: &quot;me&quot;,
+        &quot;text&quot;: &quot;Baik, Pak. Terima kasih&quot;,
+        &quot;sent_at&quot;: &quot;2026-12-05T08:20:00Z&quot;,
+        &quot;is_read&quot;: true
+      },
+      &quot;unread_count&quot;: 0,
+      &quot;is_pinned&quot;: true,
+      &quot;is_muted&quot;: false,
+      &quot;updated_at&quot;: &quot;2026-12-05T08:20:00Z&quot;
+    },
+    {
+      &quot;id&quot;: 8,
+      &quot;contact&quot;: {
+        &quot;id&quot;: 7,
+        &quot;name&quot;: &quot;Melati Anggun&quot;,
+        &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-007&quot;,
+        &quot;status&quot;: &quot;offline&quot;
+      },
+      &quot;last_message&quot;: {
+        &quot;id&quot;: 30,
+        &quot;sender&quot;: &quot;contact&quot;,
+        &quot;text&quot;: &quot;Oke, aku simpankan satu&quot;,
+        &quot;sent_at&quot;: &quot;2026-12-04T16:30:00Z&quot;,
+        &quot;is_read&quot;: true
+      },
+      &quot;unread_count&quot;: 0,
+      &quot;is_pinned&quot;: false,
+      &quot;is_muted&quot;: false,
+      &quot;updated_at&quot;: &quot;2026-12-04T16:30:00Z&quot;
+    },
+    {
+      &quot;id&quot;: 9,
+      &quot;contact&quot;: {
+        &quot;id&quot;: 9,
+        &quot;name&quot;: &quot;Anisa Febrianti&quot;,
+        &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-009&quot;,
+        &quot;status&quot;: &quot;offline&quot;
+      },
+      &quot;last_message&quot;: {
+        &quot;id&quot;: 33,
+        &quot;sender&quot;: &quot;me&quot;,
+        &quot;text&quot;: &quot;Traktirannya ditunggu di kantin ya&quot;,
+        &quot;sent_at&quot;: &quot;2026-12-03T19:00:00Z&quot;,
+        &quot;is_read&quot;: true
+      },
+      &quot;unread_count&quot;: 0,
+      &quot;is_pinned&quot;: false,
+      &quot;is_muted&quot;: false,
+      &quot;updated_at&quot;: &quot;2026-12-03T19:00:00Z&quot;
+    },
+    {
+      &quot;id&quot;: 10,
+      &quot;contact&quot;: {
+        &quot;id&quot;: 10,
+        &quot;name&quot;: &quot;Bayu Samudra&quot;,
+        &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-010&quot;,
+        &quot;status&quot;: &quot;offline&quot;
+      },
+      &quot;last_message&quot;: {
+        &quot;id&quot;: 36,
+        &quot;sender&quot;: &quot;contact&quot;,
+        &quot;text&quot;: &quot;Sip, nanti kita bagi tugas desain sama coding&quot;,
+        &quot;sent_at&quot;: &quot;2026-12-01T10:00:00Z&quot;,
+        &quot;is_read&quot;: true
+      },
+      &quot;unread_count&quot;: 0,
+      &quot;is_pinned&quot;: false,
+      &quot;is_muted&quot;: false,
+      &quot;updated_at&quot;: &quot;2026-12-01T10:00:00Z&quot;
+    }
+  ],
+  &quot;meta&quot;: {
+    &quot;page&quot;: 1,
+    &quot;limit&quot;: 10,
+    &quot;total&quot;: 10,
+    &quot;total_pages&quot;: 1
+  }
+}</code></pre><p class="muted">Error yang mungkin: 400, 500. Lihat tabel status dan aturan validasi.</p></div></details><details class="endpoint" data-search="Chat Detail percakapan /api/v1/chats/:id" data-method="GET" data-phase="Utama"><summary><span class="method get">GET</span><code>/api/v1/chats/:id</code><span class="endpoint-title">Detail percakapan</span><span class="access">Publik</span></summary><div class="endpoint-body"><p><span class="chip">Utama</span> <span class="chip">Chat</span></p><p>Satu percakapan berdasarkan ID integer positif: profil kontak lengkap dan semua pesan, urut dari yang terlama. sender bernilai me (pesan sendiri, tampil di kanan) atau contact (tampil di kiri). Data tidak ditemukan menghasilkan 404.</p><h4>Request body</h4><p class="muted">Tidak ada body.</p><h4>Respons 200</h4><pre><code>{
+  &quot;success&quot;: true,
+  &quot;message&quot;: &quot;Data berhasil diambil.&quot;,
+  &quot;data&quot;: {
+    &quot;id&quot;: 1,
+    &quot;contact&quot;: {
+      &quot;id&quot;: 1,
+      &quot;name&quot;: &quot;Rizal Fadillah&quot;,
+      &quot;phone&quot;: &quot;+62 812-0000-0001&quot;,
+      &quot;about&quot;: &quot;Teman sekelas XI RPL 1. Suka ngoding dan main futsal.&quot;,
+      &quot;avatar_url&quot;: &quot;https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-001&quot;,
+      &quot;status&quot;: &quot;online&quot;,
+      &quot;last_seen_at&quot;: null,
+      &quot;is_favorite&quot;: true
+    },
+    &quot;unread_count&quot;: 2,
+    &quot;is_pinned&quot;: false,
+    &quot;is_muted&quot;: false,
+    &quot;updated_at&quot;: &quot;2026-12-08T09:15:00Z&quot;,
+    &quot;messages&quot;: [
+      {
+        &quot;id&quot;: 1,
+        &quot;sender&quot;: &quot;me&quot;,
+        &quot;text&quot;: &quot;Zal, tugas kelompok PBO udah sampai mana?&quot;,
+        &quot;sent_at&quot;: &quot;2026-12-08T08:40:00Z&quot;,
+        &quot;is_read&quot;: true
+      },
+      {
+        &quot;id&quot;: 2,
+        &quot;sender&quot;: &quot;contact&quot;,
+        &quot;text&quot;: &quot;Class diagram udah jadi, tinggal codingnya&quot;,
+        &quot;sent_at&quot;: &quot;2026-12-08T08:52:00Z&quot;,
+        &quot;is_read&quot;: true
+      },
+      {
+        &quot;id&quot;: 3,
+        &quot;sender&quot;: &quot;me&quot;,
+        &quot;text&quot;: &quot;Oke, aku kerjain bagian login ya&quot;,
+        &quot;sent_at&quot;: &quot;2026-12-08T08:55:00Z&quot;,
+        &quot;is_read&quot;: true
+      },
+      {
+        &quot;id&quot;: 4,
+        &quot;sender&quot;: &quot;contact&quot;,
+        &quot;text&quot;: &quot;Siap. Nanti push ke repo kelompok aja&quot;,
+        &quot;sent_at&quot;: &quot;2026-12-08T09:10:00Z&quot;,
+        &quot;is_read&quot;: false
+      },
+      {
+        &quot;id&quot;: 5,
+        &quot;sender&quot;: &quot;contact&quot;,
+        &quot;text&quot;: &quot;Deadline Jumat jam 12 siang ya, jangan lupa 🙏&quot;,
+        &quot;sent_at&quot;: &quot;2026-12-08T09:15:00Z&quot;,
+        &quot;is_read&quot;: false
+      }
+    ]
+  }
 }</code></pre><p class="muted">Error yang mungkin: 400, 404, 500. Lihat tabel status dan aturan validasi.</p></div></details><details class="endpoint" data-search="Sistem Status API /api/v1/health" data-method="GET" data-phase="Pendukung"><summary><span class="method get">GET</span><code>/api/v1/health</code><span class="endpoint-title">Status API</span><span class="access">Publik</span></summary><div class="endpoint-body"><p><span class="chip">Pendukung</span> <span class="chip">Sistem</span></p><p>Memastikan function merespons. Tidak memeriksa database karena backend tidak memakai database.</p><h4>Request body</h4><p class="muted">Tidak ada body.</p><h4>Respons 200</h4><pre><code>{
   &quot;success&quot;: true,
   &quot;message&quot;: &quot;Data berhasil diambil.&quot;,
@@ -837,7 +1848,7 @@ GET /api/v1/news?category=kegiatan&amp;sort=published_at&amp;order=desc</code></
 students.class_id → classes.id → majors.id (major_id)
 classes.homeroom_teacher_id → teachers.id
 teachers.subject_ids[] → subjects.id
-news.author_id → users.id</code></pre><h3>User</h3><p>Profil aman; password hash hanya berada pada fixture internal.</p><div class="table-wrap"><table><thead><tr><th>Field</th><th>Tipe</th><th>Keterangan</th></tr></thead><tbody><tr><td>id</td><td>integer</td><td>ID akun demo; null hanya pada respons register simulasi.</td></tr><tr><td>name</td><td>string</td><td>Nama pengguna.</td></tr><tr><td>email</td><td>string</td><td>Alamat email demo; unik pada fixture.</td></tr><tr><td>role</td><td>enum</td><td>admin | teacher | student</td></tr><tr><td>photo_url</td><td>string URL</td><td>Avatar ilustrasi DiceBear; tidak disertakan pada register simulasi.</td></tr></tbody></table></div><h3>Siswa</h3><p>Satu siswa terhubung dengan satu kelas.</p><div class="table-wrap"><table><thead><tr><th>Field</th><th>Tipe</th><th>Keterangan</th></tr></thead><tbody><tr><td>id</td><td>integer</td><td>ID siswa.</td></tr><tr><td>user_id</td><td>integer / null</td><td>Relasi ke akun demo; null bila siswa tidak memiliki akun demo.</td></tr><tr><td>nis</td><td>string</td><td>Nomor induk unik, mempertahankan nol di depan.</td></tr><tr><td>name</td><td>string</td><td>Nama fiktif.</td></tr><tr><td>gender</td><td>enum</td><td>male | female</td></tr><tr><td>birth_date</td><td>string</td><td>Tanggal valid YYYY-MM-DD, tidak di masa depan.</td></tr><tr><td>class_id</td><td>integer</td><td>Harus ada pada classes.</td></tr><tr><td>photo_url</td><td>string URL</td><td>Avatar ilustrasi, bukan foto asli.</td></tr></tbody></table></div><h3>Guru</h3><p>Satu guru bisa mengampu beberapa pelajaran.</p><div class="table-wrap"><table><thead><tr><th>Field</th><th>Tipe</th><th>Keterangan</th></tr></thead><tbody><tr><td>id</td><td>integer</td><td>ID guru.</td></tr><tr><td>user_id</td><td>integer / null</td><td>Relasi ke akun demo.</td></tr><tr><td>teacher_code</td><td>string</td><td>Kode guru unik pada fixture.</td></tr><tr><td>name</td><td>string</td><td>Nama fiktif.</td></tr><tr><td>gender</td><td>enum</td><td>male | female</td></tr><tr><td>subject_ids</td><td>integer[]</td><td>ID unik yang tersedia pada subjects; minimal satu.</td></tr><tr><td>photo_url</td><td>string URL</td><td>Avatar ilustrasi, bukan foto asli.</td></tr></tbody></table></div><h3>Pelajaran</h3><p>Daftar mata pelajaran.</p><div class="table-wrap"><table><thead><tr><th>Field</th><th>Tipe</th><th>Keterangan</th></tr></thead><tbody><tr><td>id</td><td>integer</td><td>ID pelajaran.</td></tr><tr><td>code</td><td>string</td><td>Kode unik pada fixture.</td></tr><tr><td>name</td><td>string</td><td>Nama pelajaran.</td></tr><tr><td>description</td><td>string</td><td>Deskripsi singkat.</td></tr></tbody></table></div><h3>Berita</h3><p>Berita contoh yang sudah dipublikasikan; tidak ada status draft pada versi awal.</p><div class="table-wrap"><table><thead><tr><th>Field</th><th>Tipe</th><th>Keterangan</th></tr></thead><tbody><tr><td>id</td><td>integer</td><td>ID berita.</td></tr><tr><td>title</td><td>string</td><td>Judul berita.</td></tr><tr><td>slug</td><td>string</td><td>Slug unik, hanya baca; detail menggunakan ID.</td></tr><tr><td>excerpt</td><td>string</td><td>Ringkasan berita.</td></tr><tr><td>content</td><td>string</td><td>Teks biasa, bukan HTML.</td></tr><tr><td>image_url</td><td>string URL</td><td>URL HTTPS gambar berita.</td></tr><tr><td>author_id</td><td>integer</td><td>ID users, bukan teachers; penulis harus akun admin/guru.</td></tr><tr><td>category</td><td>enum</td><td>kegiatan | prestasi | pengumuman</td></tr><tr><td>published_at</td><td>string</td><td>Waktu ISO 8601 UTC.</td></tr></tbody></table></div><h3>Kelas</h3><p>Kelas dengan satu jurusan dan wali kelas.</p><div class="table-wrap"><table><thead><tr><th>Field</th><th>Tipe</th><th>Keterangan</th></tr></thead><tbody><tr><td>id</td><td>integer</td><td>ID kelas.</td></tr><tr><td>name</td><td>string</td><td>Contoh X RPL 1.</td></tr><tr><td>grade</td><td>integer</td><td>10 | 11 | 12</td></tr><tr><td>major_id</td><td>integer</td><td>Relasi ke majors.</td></tr><tr><td>homeroom_teacher_id</td><td>integer</td><td>Relasi ke teachers.</td></tr><tr><td>academic_year</td><td>string</td><td>Contoh 2026/2027.</td></tr></tbody></table></div><h3>Jurusan</h3><p>Daftar jurusan sekolah.</p><div class="table-wrap"><table><thead><tr><th>Field</th><th>Tipe</th><th>Keterangan</th></tr></thead><tbody><tr><td>id</td><td>integer</td><td>ID jurusan.</td></tr><tr><td>code</td><td>string</td><td>Kode unik, misalnya RPL.</td></tr><tr><td>name</td><td>string</td><td>Nama jurusan.</td></tr><tr><td>description</td><td>string</td><td>Deskripsi singkat.</td></tr></tbody></table></div><div class="notice"><strong>Foto ilustrasi</strong><p>Contoh seed: <code>sekolahlab-student-001</code> dan <code>sekolahlab-teacher-001</code>. Seed stabil untuk setiap ID; hasil perlu dicek agar avatar fixture berbeda secara visual. Tidak menggunakan foto orang asli untuk siswa/guru.</p><p><a href="https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-student-001" target="_blank" rel="noreferrer">Lihat contoh siswa ↗</a> · <a href="https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-teacher-001" target="_blank" rel="noreferrer">Lihat contoh guru ↗</a></p></div></section><section id="mutations"><span class="eyebrow">KONTRAK V1</span><h2>Aturan edit dan hapus.</h2><p>PATCH memakai perubahan sebagian. Minimal satu field; body kosong, field asing, field hanya-baca, atau nilai null yang tidak diizinkan menghasilkan 422. Autentikasi diperiksa sebelum data resource. DELETE tidak membutuhkan body.</p><div class="table-wrap"><table><thead><tr><th>Resource</th><th>Field yang boleh diedit</th><th>Hanya baca</th></tr></thead><tbody><tr><td>Siswa</td><td>nis, name, gender, birth_date, class_id</td><td>id, user_id, photo_url</td></tr><tr><td>Guru</td><td>teacher_code, name, gender, subject_ids</td><td>id, user_id, photo_url</td></tr><tr><td>Pelajaran</td><td>code, name, description</td><td>id</td></tr><tr><td>Berita</td><td>title, excerpt, content, image_url, category</td><td>id, slug, author_id, published_at</td></tr></tbody></table></div><p>Nama/judul: 2–150 karakter. NIS/kode: 1–30 karakter, unik dengan perbandingan case-sensitive di fixture (kecuali record sendiri); duplikat menghasilkan 409. Deskripsi/ringkasan: 1–500 karakter. Isi berita: 1–10.000 karakter. URL berita: HTTPS valid, maksimal 2.048 karakter, tanpa username/password pada URL. Tanggal lahir harus tanggal kalender valid dan tidak di masa depan. class_id dan semua subject_ids wajib merujuk fixture yang ada; kesalahan relasi menghasilkan 422. Array subject_ids harus berisi integer positif unik dan minimal satu item.</p><p>Semua field string dipangkas spasinya sebelum validasi kecuali password. Edit tidak mengubah fixture akun users yang terhubung. Setiap PATCH selalu memakai data awal sebagai dasar, bukan hasil PATCH sebelumnya. Slug berita tetap sama meski judul dalam respons simulasi berubah.</p><p>Penghapusan relasi tidak disimulasikan secara berantai. Tidak ada endpoint tambah siswa/guru/pelajaran/berita di versi pertama; endpoint POST hanya untuk auth.</p></section><section id="responses"><span class="eyebrow">KONTRAK V1</span><h2>Format respons dan error.</h2><p>Respons API menggunakan <code>Content-Type: application/json</code>. GET detail dan auth mengembalikan objek pada data; daftar mengembalikan array beserta meta pagination. Respons endpoint utama selalu JSON. Preflight OPTIONS untuk CORS mengembalikan 204 tanpa body.</p><pre><code>{
+news.author_id → users.id</code></pre><h3>User</h3><p>Profil aman; password hash hanya berada pada fixture internal.</p><div class="table-wrap"><table><thead><tr><th>Field</th><th>Tipe</th><th>Keterangan</th></tr></thead><tbody><tr><td>id</td><td>integer</td><td>ID akun demo; null hanya pada respons register simulasi.</td></tr><tr><td>name</td><td>string</td><td>Nama pengguna.</td></tr><tr><td>email</td><td>string</td><td>Alamat email demo; unik pada fixture.</td></tr><tr><td>role</td><td>enum</td><td>admin | teacher | student</td></tr><tr><td>photo_url</td><td>string URL</td><td>Avatar ilustrasi DiceBear; tidak disertakan pada register simulasi.</td></tr></tbody></table></div><h3>Siswa</h3><p>Satu siswa terhubung dengan satu kelas.</p><div class="table-wrap"><table><thead><tr><th>Field</th><th>Tipe</th><th>Keterangan</th></tr></thead><tbody><tr><td>id</td><td>integer</td><td>ID siswa.</td></tr><tr><td>user_id</td><td>integer / null</td><td>Relasi ke akun demo; null bila siswa tidak memiliki akun demo.</td></tr><tr><td>nis</td><td>string</td><td>Nomor induk unik, mempertahankan nol di depan.</td></tr><tr><td>name</td><td>string</td><td>Nama fiktif.</td></tr><tr><td>gender</td><td>enum</td><td>male | female</td></tr><tr><td>birth_date</td><td>string</td><td>Tanggal valid YYYY-MM-DD, tidak di masa depan.</td></tr><tr><td>class_id</td><td>integer</td><td>Harus ada pada classes.</td></tr><tr><td>photo_url</td><td>string URL</td><td>Avatar ilustrasi, bukan foto asli.</td></tr></tbody></table></div><h3>Guru</h3><p>Satu guru bisa mengampu beberapa pelajaran.</p><div class="table-wrap"><table><thead><tr><th>Field</th><th>Tipe</th><th>Keterangan</th></tr></thead><tbody><tr><td>id</td><td>integer</td><td>ID guru.</td></tr><tr><td>user_id</td><td>integer / null</td><td>Relasi ke akun demo.</td></tr><tr><td>teacher_code</td><td>string</td><td>Kode guru unik pada fixture.</td></tr><tr><td>name</td><td>string</td><td>Nama fiktif.</td></tr><tr><td>gender</td><td>enum</td><td>male | female</td></tr><tr><td>subject_ids</td><td>integer[]</td><td>ID unik yang tersedia pada subjects; minimal satu.</td></tr><tr><td>photo_url</td><td>string URL</td><td>Avatar ilustrasi, bukan foto asli.</td></tr></tbody></table></div><h3>Pelajaran</h3><p>Daftar mata pelajaran.</p><div class="table-wrap"><table><thead><tr><th>Field</th><th>Tipe</th><th>Keterangan</th></tr></thead><tbody><tr><td>id</td><td>integer</td><td>ID pelajaran.</td></tr><tr><td>code</td><td>string</td><td>Kode unik pada fixture.</td></tr><tr><td>name</td><td>string</td><td>Nama pelajaran.</td></tr><tr><td>description</td><td>string</td><td>Deskripsi singkat.</td></tr></tbody></table></div><h3>Berita</h3><p>Berita contoh yang sudah dipublikasikan; tidak ada status draft pada versi awal.</p><div class="table-wrap"><table><thead><tr><th>Field</th><th>Tipe</th><th>Keterangan</th></tr></thead><tbody><tr><td>id</td><td>integer</td><td>ID berita.</td></tr><tr><td>title</td><td>string</td><td>Judul berita.</td></tr><tr><td>slug</td><td>string</td><td>Slug unik, hanya baca; detail menggunakan ID.</td></tr><tr><td>excerpt</td><td>string</td><td>Ringkasan berita.</td></tr><tr><td>content</td><td>string</td><td>Teks biasa, bukan HTML.</td></tr><tr><td>image_url</td><td>string URL</td><td>URL HTTPS gambar berita.</td></tr><tr><td>author_id</td><td>integer</td><td>ID users, bukan teachers; penulis harus akun admin/guru.</td></tr><tr><td>category</td><td>enum</td><td>kegiatan | prestasi | pengumuman</td></tr><tr><td>published_at</td><td>string</td><td>Waktu ISO 8601 UTC.</td></tr></tbody></table></div><h3>Kelas</h3><p>Kelas dengan satu jurusan dan wali kelas.</p><div class="table-wrap"><table><thead><tr><th>Field</th><th>Tipe</th><th>Keterangan</th></tr></thead><tbody><tr><td>id</td><td>integer</td><td>ID kelas.</td></tr><tr><td>name</td><td>string</td><td>Contoh X RPL 1.</td></tr><tr><td>grade</td><td>integer</td><td>10 | 11 | 12</td></tr><tr><td>major_id</td><td>integer</td><td>Relasi ke majors.</td></tr><tr><td>homeroom_teacher_id</td><td>integer</td><td>Relasi ke teachers.</td></tr><tr><td>academic_year</td><td>string</td><td>Contoh 2026/2027.</td></tr></tbody></table></div><h3>Jurusan</h3><p>Daftar jurusan sekolah.</p><div class="table-wrap"><table><thead><tr><th>Field</th><th>Tipe</th><th>Keterangan</th></tr></thead><tbody><tr><td>id</td><td>integer</td><td>ID jurusan.</td></tr><tr><td>code</td><td>string</td><td>Kode unik, misalnya RPL.</td></tr><tr><td>name</td><td>string</td><td>Nama jurusan.</td></tr><tr><td>description</td><td>string</td><td>Deskripsi singkat.</td></tr></tbody></table></div><h3>Menu kafe</h3><p>Daftar minuman kafe sekolah, dibagi menjadi coffee dan non-coffee. Hanya baca (GET daftar dan detail).</p><div class="table-wrap"><table><thead><tr><th>Field</th><th>Tipe</th><th>Keterangan</th></tr></thead><tbody><tr><td>id</td><td>integer</td><td>ID menu.</td></tr><tr><td>name</td><td>string</td><td>Nama minuman.</td></tr><tr><td>slug</td><td>string</td><td>Slug unik.</td></tr><tr><td>type</td><td>string</td><td>coffee atau non-coffee.</td></tr><tr><td>description</td><td>string</td><td>Deskripsi singkat.</td></tr><tr><td>price</td><td>integer</td><td>Harga dalam rupiah, tanpa desimal.</td></tr><tr><td>currency</td><td>string</td><td>Selalu IDR.</td></tr><tr><td>temperature</td><td>string</td><td>hot atau iced.</td></tr><tr><td>ingredients</td><td>string[]</td><td>Daftar bahan utama.</td></tr><tr><td>is_available</td><td>boolean</td><td>Status ketersediaan menu.</td></tr><tr><td>image_url</td><td>string</td><td>URL HTTPS foto ilustrasi Unsplash (800×800).</td></tr></tbody></table></div><h3>Cake &amp; bakery</h3><p>Daftar kue dan roti kafe sekolah, dibagi menjadi cake dan bakery. Hanya baca (GET daftar dan detail).</p><div class="table-wrap"><table><thead><tr><th>Field</th><th>Tipe</th><th>Keterangan</th></tr></thead><tbody><tr><td>id</td><td>integer</td><td>ID item.</td></tr><tr><td>name</td><td>string</td><td>Nama kue/roti.</td></tr><tr><td>slug</td><td>string</td><td>Slug unik.</td></tr><tr><td>type</td><td>string</td><td>cake atau bakery.</td></tr><tr><td>description</td><td>string</td><td>Deskripsi singkat.</td></tr><tr><td>price</td><td>integer</td><td>Harga dalam rupiah, tanpa desimal.</td></tr><tr><td>currency</td><td>string</td><td>Selalu IDR.</td></tr><tr><td>unit</td><td>string</td><td>Satuan jual: slice, pcs, atau cup.</td></tr><tr><td>ingredients</td><td>string[]</td><td>Daftar bahan utama.</td></tr><tr><td>is_available</td><td>boolean</td><td>Status ketersediaan.</td></tr><tr><td>image_url</td><td>string</td><td>URL HTTPS foto ilustrasi Unsplash (800×800).</td></tr></tbody></table></div><h3>Komik</h3><p>Daftar komik fiktif, dibagi menjadi manga dan comic. Judul, penulis, dan sinopsis adalah karangan. Hanya baca (GET daftar dan detail).</p><div class="table-wrap"><table><thead><tr><th>Field</th><th>Tipe</th><th>Keterangan</th></tr></thead><tbody><tr><td>id</td><td>integer</td><td>ID komik.</td></tr><tr><td>title</td><td>string</td><td>Judul komik.</td></tr><tr><td>slug</td><td>string</td><td>Slug unik.</td></tr><tr><td>type</td><td>string</td><td>manga atau comic.</td></tr><tr><td>genre</td><td>string</td><td>action, adventure, fantasy, mystery, atau slice-of-life.</td></tr><tr><td>author</td><td>string</td><td>Nama penulis fiktif.</td></tr><tr><td>synopsis</td><td>string</td><td>Sinopsis singkat.</td></tr><tr><td>price</td><td>integer</td><td>Harga dalam rupiah, tanpa desimal.</td></tr><tr><td>currency</td><td>string</td><td>Selalu IDR.</td></tr><tr><td>pages</td><td>integer</td><td>Jumlah halaman.</td></tr><tr><td>published_year</td><td>integer</td><td>Tahun terbit.</td></tr><tr><td>rating</td><td>number</td><td>Rating 0–5 dengan satu desimal.</td></tr><tr><td>is_available</td><td>boolean</td><td>Status ketersediaan.</td></tr><tr><td>image_url</td><td>string</td><td>URL HTTPS sampul ilustrasi Unsplash (600×800), bukan sampul komik asli.</td></tr></tbody></table></div><h3>Kontak</h3><p>Daftar kontak fiktif untuk latihan aplikasi chat. Hanya baca.</p><div class="table-wrap"><table><thead><tr><th>Field</th><th>Tipe</th><th>Keterangan</th></tr></thead><tbody><tr><td>id</td><td>integer</td><td>ID kontak.</td></tr><tr><td>name</td><td>string</td><td>Nama kontak.</td></tr><tr><td>phone</td><td>string</td><td>Nomor telepon fiktif.</td></tr><tr><td>about</td><td>string</td><td>Bio singkat.</td></tr><tr><td>avatar_url</td><td>string</td><td>Avatar DiceBear dengan seed <code>sekolahlab-contact-ID</code>.</td></tr><tr><td>status</td><td>string</td><td>online atau offline.</td></tr><tr><td>last_seen_at</td><td>string|null</td><td>Waktu terakhir dilihat (ISO 8601 UTC); null saat online.</td></tr><tr><td>is_favorite</td><td>boolean</td><td>Kontak favorit.</td></tr></tbody></table></div><h3>Percakapan (daftar)</h3><p>Item pada <code>GET /chats</code>. Dilihat dari sudut pandang satu pengguna demo ("saya"). Field turunan dihitung dari pesan.</p><div class="table-wrap"><table><thead><tr><th>Field</th><th>Tipe</th><th>Keterangan</th></tr></thead><tbody><tr><td>id</td><td>integer</td><td>ID percakapan.</td></tr><tr><td>contact</td><td>object</td><td>Kartu kontak: id, name, avatar_url, status.</td></tr><tr><td>last_message</td><td>object</td><td>Pesan terakhir: id, sender, text, sent_at, is_read.</td></tr><tr><td>unread_count</td><td>integer</td><td>Jumlah pesan dari kontak yang belum dibaca.</td></tr><tr><td>is_pinned</td><td>boolean</td><td>Percakapan disematkan.</td></tr><tr><td>is_muted</td><td>boolean</td><td>Notifikasi dibisukan.</td></tr><tr><td>updated_at</td><td>string</td><td>Waktu pesan terakhir (ISO 8601 UTC).</td></tr></tbody></table></div><h3>Percakapan (detail) dan pesan</h3><p><code>GET /chats/:id</code> memuat field daftar tanpa <code>last_message</code>, <code>contact</code> berisi profil lengkap, ditambah <code>messages</code> yang urut dari yang terlama. Setiap pesan:</p><div class="table-wrap"><table><thead><tr><th>Field</th><th>Tipe</th><th>Keterangan</th></tr></thead><tbody><tr><td>id</td><td>integer</td><td>ID pesan, unik di semua percakapan.</td></tr><tr><td>sender</td><td>string</td><td>me (pesan sendiri, tampil di kanan) atau contact (tampil di kiri).</td></tr><tr><td>text</td><td>string</td><td>Isi pesan.</td></tr><tr><td>sent_at</td><td>string</td><td>Waktu kirim (ISO 8601 UTC).</td></tr><tr><td>is_read</td><td>boolean</td><td>Pesan contact: sudah dibaca saya. Pesan me: sudah dibaca kontak (centang biru).</td></tr></tbody></table></div><div class="notice"><strong>Foto ilustrasi</strong><p>Contoh seed: <code>sekolahlab-student-001</code> dan <code>sekolahlab-teacher-001</code>. Seed stabil untuk setiap ID; hasil perlu dicek agar avatar fixture berbeda secara visual. Tidak menggunakan foto orang asli untuk siswa/guru.</p><p><a href="https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-student-001" target="_blank" rel="noreferrer">Lihat contoh siswa ↗</a> · <a href="https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-teacher-001" target="_blank" rel="noreferrer">Lihat contoh guru ↗</a></p></div></section><section id="mutations"><span class="eyebrow">KONTRAK V1</span><h2>Aturan edit dan hapus.</h2><p>PATCH memakai perubahan sebagian. Minimal satu field; body kosong, field asing, field hanya-baca, atau nilai null yang tidak diizinkan menghasilkan 422. Autentikasi diperiksa sebelum data resource. DELETE tidak membutuhkan body.</p><div class="table-wrap"><table><thead><tr><th>Resource</th><th>Field yang boleh diedit</th><th>Hanya baca</th></tr></thead><tbody><tr><td>Siswa</td><td>nis, name, gender, birth_date, class_id</td><td>id, user_id, photo_url</td></tr><tr><td>Guru</td><td>teacher_code, name, gender, subject_ids</td><td>id, user_id, photo_url</td></tr><tr><td>Pelajaran</td><td>code, name, description</td><td>id</td></tr><tr><td>Berita</td><td>title, excerpt, content, image_url, category</td><td>id, slug, author_id, published_at</td></tr></tbody></table></div><p>Nama/judul: 2–150 karakter. NIS/kode: 1–30 karakter, unik dengan perbandingan case-sensitive di fixture (kecuali record sendiri); duplikat menghasilkan 409. Deskripsi/ringkasan: 1–500 karakter. Isi berita: 1–10.000 karakter. URL berita: HTTPS valid, maksimal 2.048 karakter, tanpa username/password pada URL. Tanggal lahir harus tanggal kalender valid dan tidak di masa depan. class_id dan semua subject_ids wajib merujuk fixture yang ada; kesalahan relasi menghasilkan 422. Array subject_ids harus berisi integer positif unik dan minimal satu item.</p><p>Semua field string dipangkas spasinya sebelum validasi kecuali password. Edit tidak mengubah fixture akun users yang terhubung. Setiap PATCH selalu memakai data awal sebagai dasar, bukan hasil PATCH sebelumnya. Slug berita tetap sama meski judul dalam respons simulasi berubah.</p><p>Penghapusan relasi tidak disimulasikan secara berantai. Tidak ada endpoint tambah siswa/guru/pelajaran/berita di versi pertama; endpoint POST hanya untuk auth.</p></section><section id="responses"><span class="eyebrow">KONTRAK V1</span><h2>Format respons dan error.</h2><p>Respons API menggunakan <code>Content-Type: application/json</code>. GET detail dan auth mengembalikan objek pada data; daftar mengembalikan array beserta meta pagination. Respons endpoint utama selalu JSON. Preflight OPTIONS untuk CORS mengembalikan 204 tanpa body.</p><pre><code>{
   &quot;success&quot;: false,
   &quot;message&quot;: &quot;Validasi gagal.&quot;,
   &quot;errors&quot;: {
@@ -882,7 +1893,7 @@ console.log(profile.data);</code></pre><h3>3. Simulasi edit siswa</h3><pre><code
 const edited = await editResponse.json();
 if (!editResponse.ok) throw new Error(edited.message);
 console.log(edited.data); // Hasil simulasi
-// GET /students/1 berikutnya tetap mengembalikan data awal.</code></pre></section><section id="scope"><span class="eyebrow">KONTRAK V1</span><h2>Batas versi pertama.</h2><div class="table-wrap"><table><thead><tr><th>Tahap</th><th>Cakupan</th></tr></thead><tbody><tr><td>Selesai · Endpoint baca</td><td>Data contoh, auth, GET siswa/guru/pelajaran/berita, GET kelas/jurusan, health, dokumentasi HTML.</td></tr><tr><td>Selesai · Simulasi perubahan</td><td>PATCH/DELETE simulasi pada empat resource utama; validasi, error, CORS, dan pengujian lokal. Deployment online masih perlu dilakukan.</td></tr><tr><td>Berikutnya</td><td>Jadwal pembelajaran: class_id, subject_id, teacher_id, day, start_time, end_time. Belum ada endpoint dalam 24 mapping ini.</td></tr><tr><td>Di luar cakupan</td><td>Database, akun register permanen, upload foto, refresh token, reset password, CRUD kelas/jurusan, dan dashboard admin.</td></tr></tbody></table></div><p>Fixture tersedia: 30 siswa, 10 guru, 10 pelajaran, 13 kelas, 10 jurusan, 10 berita, 10 akun demo. Mayoritas siswa/guru boleh memiliki <code>user_id: null</code>; akun demo siswa/guru masing-masing mengacu satu profil. Seluruh identitas bersifat fiktif.</p><p>Implementasi memakai Express yang dibungkus menjadi Netlify Function. File JSON ikut bundle function; file dokumentasi menjadi halaman statis. Secret token disetel di Netlify dan tidak dimasukkan ke GitHub. Repo belum dihubungkan ke Netlify dan deployment online belum diuji.</p><div class="notice"><strong>Perilaku simulasi</strong><p>Nama field dan endpoint • GET publik • admin untuk edit/hapus • register simulasi tanpa login akun baru • jadwal di tahap berikutnya.</p></div></section><section id="sources"><span class="eyebrow">KONTRAK V1</span><h2>Referensi dan sumber gambar.</h2><ul><li><a href="https://docs.netlify.com/build/frameworks/framework-setup-guides/express/">Panduan resmi Express di Netlify</a></li><li><a href="https://docs.netlify.com/build/functions/configuration/">Konfigurasi dan penyertaan file Functions</a></li><li><a href="https://www.dicebear.com/how-to-use/http-api">DiceBear HTTP API</a> — layanan publik gratis untuk penggunaan nonkomersial.</li><li><a href="https://www.dicebear.com/styles/avataaars/">Gaya Avataaars dan lisensi ilustrasi</a></li><li>Foto ilustrasi Unsplash: <a href="https://unsplash.com/photos/books-are-open-on-a-wooden-table-79IBSeVqN88">buku terbuka — Taylor Burnfield</a>, <a href="https://unsplash.com/photos/a-stack-of-books-FDuxrHs9zpE">tumpukan buku — Eman Ali</a>, <a href="https://unsplash.com/photos/empty-basketball-court-YO1A16JteXg">lapangan basket — travis jones</a>, dan <a href="https://unsplash.com/photos/flat-screen-monitor-turned-on-CosHjyONRk8">komputer — Fernando Hernandez</a>. <a href="https://unsplash.com/license">Lisensi Unsplash</a>.</li></ul><p class="muted">Versi 1 · 17 September 2026. Implementasi dan pengujian lokal tersedia; deployment online belum dilakukan.</p></section><footer>SekolahLab API · Dokumentasi v1 · 2026</footer></main><script>const items=[...document.querySelectorAll('.endpoint')];
+// GET /students/1 berikutnya tetap mengembalikan data awal.</code></pre></section><section id="scope"><span class="eyebrow">KONTRAK V1</span><h2>Batas versi pertama.</h2><div class="table-wrap"><table><thead><tr><th>Tahap</th><th>Cakupan</th></tr></thead><tbody><tr><td>Selesai · Endpoint baca</td><td>Data contoh, auth, GET siswa/guru/pelajaran/berita, GET kelas/jurusan, GET menu kafe/cake &amp; bakery/komik, GET kontak/percakapan, health, dokumentasi HTML.</td></tr><tr><td>Selesai · Simulasi perubahan</td><td>PATCH/DELETE simulasi pada empat resource utama; validasi, error, CORS, dan pengujian lokal. Deployment online masih perlu dilakukan.</td></tr><tr><td>Berikutnya</td><td>Jadwal pembelajaran: class_id, subject_id, teacher_id, day, start_time, end_time. Belum ada endpoint dalam 34 mapping ini.</td></tr><tr><td>Di luar cakupan</td><td>Database, akun register permanen, upload foto, refresh token, reset password, CRUD kelas/jurusan, dan dashboard admin.</td></tr></tbody></table></div><p>Fixture tersedia: 30 siswa, 10 guru, 10 pelajaran, 13 kelas, 10 jurusan, 10 berita, 10 menu kafe, 10 cake & bakery, 10 komik, 12 kontak, 10 percakapan, 10 akun demo. Mayoritas siswa/guru boleh memiliki <code>user_id: null</code>; akun demo siswa/guru masing-masing mengacu satu profil. Seluruh identitas bersifat fiktif.</p><p>Implementasi memakai Express yang dibungkus menjadi Netlify Function. File JSON ikut bundle function; file dokumentasi menjadi halaman statis. Secret token disetel di Netlify dan tidak dimasukkan ke GitHub. Repo belum dihubungkan ke Netlify dan deployment online belum diuji.</p><div class="notice"><strong>Perilaku simulasi</strong><p>Nama field dan endpoint • GET publik • admin untuk edit/hapus • register simulasi tanpa login akun baru • jadwal di tahap berikutnya.</p></div></section><section id="sources"><span class="eyebrow">KONTRAK V1</span><h2>Referensi dan sumber gambar.</h2><ul><li><a href="https://docs.netlify.com/build/frameworks/framework-setup-guides/express/">Panduan resmi Express di Netlify</a></li><li><a href="https://docs.netlify.com/build/functions/configuration/">Konfigurasi dan penyertaan file Functions</a></li><li><a href="https://www.dicebear.com/how-to-use/http-api">DiceBear HTTP API</a> — layanan publik gratis untuk penggunaan nonkomersial.</li><li><a href="https://www.dicebear.com/styles/avataaars/">Gaya Avataaars dan lisensi ilustrasi</a></li><li>Foto ilustrasi Unsplash: <a href="https://unsplash.com/photos/books-are-open-on-a-wooden-table-79IBSeVqN88">buku terbuka — Taylor Burnfield</a>, <a href="https://unsplash.com/photos/a-stack-of-books-FDuxrHs9zpE">tumpukan buku — Eman Ali</a>, <a href="https://unsplash.com/photos/empty-basketball-court-YO1A16JteXg">lapangan basket — travis jones</a>, dan <a href="https://unsplash.com/photos/flat-screen-monitor-turned-on-CosHjyONRk8">komputer — Fernando Hernandez</a>. <a href="https://unsplash.com/license">Lisensi Unsplash</a>.</li><li>Foto menu kafe, cake &amp; bakery, dan sampul komik: 30 foto ilustrasi Unsplash dengan <a href="https://unsplash.com/license">lisensi Unsplash</a>. Nama fotografer dan link setiap foto tercantum di <code>docs/IMAGE_SOURCES.md</code> pada repository.</li></ul><p class="muted">Versi 1 · 17 September 2026 · diperbarui 8 Desember 2026 (menu kafe, cake &amp; bakery, komik, kontak dan chat). Implementasi dan pengujian lokal tersedia; deployment online belum dilakukan.</p></section><footer>SekolahLab API · Dokumentasi v1 · 2026</footer></main><script>const items=[...document.querySelectorAll('.endpoint')];
 const search=document.querySelector('#search'),phase=document.querySelector('#phase'),method=document.querySelector('#method');
 function filter(){let count=0;const q=search.value.trim().toLowerCase();items.forEach(el=>{const shown=(el.dataset.search.toLowerCase().includes(q)||('/api/v1'+el.dataset.search).includes(q))&&(!phase.value||el.dataset.phase===phase.value)&&(!method.value||el.dataset.method===method.value);el.hidden=!shown;if(shown)count++});document.querySelector('#result-count').textContent=count+' dari '+items.length+' endpoint';document.querySelector('#empty').hidden=count!==0}
 [search,phase,method].forEach(el=>el.addEventListener('input',filter));

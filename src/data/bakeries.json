@@ -1,0 +1,192 @@
+[
+  {
+    "id": 1,
+    "name": "Blueberry Cheesecake",
+    "slug": "blueberry-cheesecake",
+    "type": "cake",
+    "description": "Cheesecake lembut dengan dasar biskuit renyah dan topping blueberry segar.",
+    "price": 38000,
+    "currency": "IDR",
+    "unit": "slice",
+    "ingredients": [
+      "keju krim",
+      "biskuit",
+      "mentega",
+      "telur",
+      "blueberry"
+    ],
+    "is_available": true,
+    "image_url": "https://images.unsplash.com/photo-1702925614886-50ad13c88d3f?auto=format&fit=crop&w=800&h=800&q=80"
+  },
+  {
+    "id": 2,
+    "name": "Chocolate Fudge Cake",
+    "slug": "chocolate-fudge-cake",
+    "type": "cake",
+    "description": "Kue cokelat berlapis dengan krim fudge cokelat, padat dan moist.",
+    "price": 35000,
+    "currency": "IDR",
+    "unit": "slice",
+    "ingredients": [
+      "cokelat",
+      "tepung terigu",
+      "telur",
+      "mentega",
+      "gula"
+    ],
+    "is_available": true,
+    "image_url": "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?auto=format&fit=crop&w=800&h=800&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Red Velvet Cake",
+    "slug": "red-velvet-cake",
+    "type": "cake",
+    "description": "Kue red velvet berlapis cream cheese frosting, lembut dengan rasa kakao ringan.",
+    "price": 36000,
+    "currency": "IDR",
+    "unit": "slice",
+    "ingredients": [
+      "tepung terigu",
+      "kakao",
+      "buttermilk",
+      "keju krim",
+      "gula"
+    ],
+    "is_available": true,
+    "image_url": "https://images.unsplash.com/photo-1560172797-c656dbab1a39?auto=format&fit=crop&w=800&h=800&q=80"
+  },
+  {
+    "id": 4,
+    "name": "Tiramisu",
+    "slug": "tiramisu",
+    "type": "cake",
+    "description": "Lapisan savoiardi yang direndam espresso dan krim mascarpone, ditaburi bubuk kakao.",
+    "price": 40000,
+    "currency": "IDR",
+    "unit": "cup",
+    "ingredients": [
+      "savoiardi",
+      "espresso",
+      "mascarpone",
+      "telur",
+      "bubuk kakao"
+    ],
+    "is_available": true,
+    "image_url": "https://images.unsplash.com/photo-1766232333746-b0a2697d6d0d?auto=format&fit=crop&w=800&h=800&q=80"
+  },
+  {
+    "id": 5,
+    "name": "Carrot Cake",
+    "slug": "carrot-cake",
+    "type": "cake",
+    "description": "Kue wortel berempah dengan cream cheese frosting dan taburan kacang pecan.",
+    "price": 34000,
+    "currency": "IDR",
+    "unit": "slice",
+    "ingredients": [
+      "wortel",
+      "tepung terigu",
+      "kayu manis",
+      "keju krim",
+      "kacang pecan"
+    ],
+    "is_available": false,
+    "image_url": "https://images.unsplash.com/photo-1790410971452-99a937a24995?auto=format&fit=crop&w=800&h=800&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Butter Croissant",
+    "slug": "butter-croissant",
+    "type": "bakery",
+    "description": "Croissant berlapis-lapis dengan mentega, renyah di luar dan lembut di dalam.",
+    "price": 25000,
+    "currency": "IDR",
+    "unit": "pcs",
+    "ingredients": [
+      "tepung terigu",
+      "mentega",
+      "ragi",
+      "susu",
+      "gula"
+    ],
+    "is_available": true,
+    "image_url": "https://images.unsplash.com/photo-1681218079567-35aef7c8e7e4?auto=format&fit=crop&w=800&h=800&q=80"
+  },
+  {
+    "id": 7,
+    "name": "Cinnamon Roll",
+    "slug": "cinnamon-roll",
+    "type": "bakery",
+    "description": "Roti gulung kayu manis dengan glaze gula manis dan ceri di atasnya.",
+    "price": 27000,
+    "currency": "IDR",
+    "unit": "pcs",
+    "ingredients": [
+      "tepung terigu",
+      "kayu manis",
+      "gula palem",
+      "mentega",
+      "gula halus"
+    ],
+    "is_available": true,
+    "image_url": "https://images.unsplash.com/photo-1786052596281-63149bee7ad5?auto=format&fit=crop&w=800&h=800&q=80"
+  },
+  {
+    "id": 8,
+    "name": "Blueberry Muffin",
+    "slug": "blueberry-muffin",
+    "type": "bakery",
+    "description": "Muffin lembut dengan blueberry utuh dan taburan gula di atasnya.",
+    "price": 22000,
+    "currency": "IDR",
+    "unit": "pcs",
+    "ingredients": [
+      "tepung terigu",
+      "blueberry",
+      "telur",
+      "susu",
+      "gula"
+    ],
+    "is_available": true,
+    "image_url": "https://images.unsplash.com/photo-1767634480773-37e4b962fa1d?auto=format&fit=crop&w=800&h=800&q=80"
+  },
+  {
+    "id": 9,
+    "name": "Strawberry Sprinkle Donut",
+    "slug": "strawberry-sprinkle-donut",
+    "type": "bakery",
+    "description": "Donat empuk berlapis glaze stroberi dengan taburan sprinkle warna-warni.",
+    "price": 15000,
+    "currency": "IDR",
+    "unit": "pcs",
+    "ingredients": [
+      "tepung terigu",
+      "ragi",
+      "glaze stroberi",
+      "sprinkle",
+      "gula"
+    ],
+    "is_available": true,
+    "image_url": "https://images.unsplash.com/photo-1783171375542-444b30048e52?auto=format&fit=crop&w=800&h=800&q=80"
+  },
+  {
+    "id": 10,
+    "name": "Banana Bread",
+    "slug": "banana-bread",
+    "type": "bakery",
+    "description": "Roti pisang lembut dengan irisan pisang karamel dan siraman glaze.",
+    "price": 24000,
+    "currency": "IDR",
+    "unit": "slice",
+    "ingredients": [
+      "pisang",
+      "tepung terigu",
+      "telur",
+      "mentega",
+      "gula palem"
+    ],
+    "is_available": true,
+    "image_url": "https://images.unsplash.com/photo-1675712841671-cbcbe2c84103?auto=format&fit=crop&w=800&h=800&q=80"
+  }
+]

@@ -10,10 +10,14 @@ function find(rows, value) {
 }
 module.exports = (collection, config) => ({
   list(req, res) {
-    const result = list(readCollection(collection), req.query, config);
+    const rows = config.listRows ? config.listRows() : readCollection(collection);
+    const result = list(rows, req.query, config);
     return ok(res, result.data, 'Data berhasil diambil.', result.meta);
   },
-  detail(req, res) { return ok(res, find(readCollection(collection), req.params.id)); },
+  detail(req, res) {
+    const row = find(readCollection(collection), req.params.id);
+    return ok(res, config.detailRow ? config.detailRow(row) : row);
+  },
   update(req, res) {
     const rows = readCollection(collection);
     const row = find(rows, req.params.id);

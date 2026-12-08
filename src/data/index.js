@@ -6,7 +6,12 @@ const collections = {
   subjects: require('./subjects.json'),
   news: require('./news.json'),
   classes: require('./classes.json'),
-  majors: require('./majors.json')
+  majors: require('./majors.json'),
+  menus: require('./menus.json'),
+  bakeries: require('./bakeries.json'),
+  comics: require('./comics.json'),
+  contacts: require('./contacts.json'),
+  chats: require('./chats.json')
 };
 // Return a copy so future simulated edits cannot mutate the shared fixtures.
 exports.readCollection = (name) => {

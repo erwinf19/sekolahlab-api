@@ -14,10 +14,11 @@ function syncDocs() {
   for (const endpoint of mapping.endpoints) {
     const name = endpoint.path.split('/')[1];
     if (!resources[name]) continue;
+    const config = resources[name];
     const rows = readCollection(name);
     if (endpoint.method === 'GET') {
-      if (endpoint.path.includes(':id')) endpoint.response.data = rows[0];
-      else Object.assign(endpoint.response, list(rows, {}, resources[name]));
+      if (endpoint.path.includes(':id')) endpoint.response.data = config.detailRow ? config.detailRow(rows[0]) : rows[0];
+      else Object.assign(endpoint.response, list(config.listRows ? config.listRows() : rows, {}, config));
     } else if (endpoint.method === 'PATCH') {
       endpoint.response.data = { ...rows[0], ...endpoint.request };
     }
@@ -27,7 +28,7 @@ function syncDocs() {
   const endpointBlock = /(<div id="endpoint-list">)[\s\S]*?(<\/div><p id="empty")/;
   if (!endpointBlock.test(html)) throw new Error('Bagian endpoint dokumentasi tidak ditemukan.');
   html = html.replace(endpointBlock, (_, start, end) => start + cards + end);
-  const counts = Object.entries({ students: 'siswa', teachers: 'guru', subjects: 'pelajaran', classes: 'kelas', majors: 'jurusan', news: 'berita', users: 'akun demo' }).map(([name, label]) => `${readCollection(name).length} ${label}`).join(', ');
+  const counts = Object.entries({ students: 'siswa', teachers: 'guru', subjects: 'pelajaran', classes: 'kelas', majors: 'jurusan', news: 'berita', menus: 'menu kafe', bakeries: 'cake & bakery', comics: 'komik', contacts: 'kontak', chats: 'percakapan', users: 'akun demo' }).map(([name, label]) => `${readCollection(name).length} ${label}`).join(', ');
   html = html.replace(/Fixture tersedia: [^.]*\./, `Fixture tersedia: ${counts}.`);
   fs.writeFileSync(path.join(root, 'mapping.json'), JSON.stringify(mapping, null, 2) + '\n');
   fs.writeFileSync(path.join(root, 'index.html'), html);

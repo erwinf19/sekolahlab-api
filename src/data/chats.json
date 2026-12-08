@@ -1,0 +1,334 @@
+[
+  {
+    "id": 1,
+    "contact_id": 1,
+    "is_pinned": false,
+    "is_muted": false,
+    "messages": [
+      {
+        "id": 1,
+        "sender": "me",
+        "text": "Zal, tugas kelompok PBO udah sampai mana?",
+        "sent_at": "2026-12-08T08:40:00Z",
+        "is_read": true
+      },
+      {
+        "id": 2,
+        "sender": "contact",
+        "text": "Class diagram udah jadi, tinggal codingnya",
+        "sent_at": "2026-12-08T08:52:00Z",
+        "is_read": true
+      },
+      {
+        "id": 3,
+        "sender": "me",
+        "text": "Oke, aku kerjain bagian login ya",
+        "sent_at": "2026-12-08T08:55:00Z",
+        "is_read": true
+      },
+      {
+        "id": 4,
+        "sender": "contact",
+        "text": "Siap. Nanti push ke repo kelompok aja",
+        "sent_at": "2026-12-08T09:10:00Z",
+        "is_read": false
+      },
+      {
+        "id": 5,
+        "sender": "contact",
+        "text": "Deadline Jumat jam 12 siang ya, jangan lupa 🙏",
+        "sent_at": "2026-12-08T09:15:00Z",
+        "is_read": false
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "contact_id": 3,
+    "is_pinned": true,
+    "is_muted": false,
+    "messages": [
+      {
+        "id": 6,
+        "sender": "contact",
+        "text": "Selamat pagi. Tugas resensi buku dikumpulkan paling lambat hari Rabu.",
+        "sent_at": "2026-12-08T06:30:00Z",
+        "is_read": true
+      },
+      {
+        "id": 7,
+        "sender": "me",
+        "text": "Baik, Bu. Boleh dikumpulkan dalam bentuk PDF?",
+        "sent_at": "2026-12-08T07:05:00Z",
+        "is_read": true
+      },
+      {
+        "id": 8,
+        "sender": "contact",
+        "text": "Boleh. Kirim lewat Google Classroom ya.",
+        "sent_at": "2026-12-08T07:20:00Z",
+        "is_read": true
+      },
+      {
+        "id": 9,
+        "sender": "me",
+        "text": "Siap, terima kasih Bu 🙏",
+        "sent_at": "2026-12-08T07:30:00Z",
+        "is_read": true
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "contact_id": 2,
+    "is_pinned": false,
+    "is_muted": false,
+    "messages": [
+      {
+        "id": 10,
+        "sender": "me",
+        "text": "Sal, boleh pinjam catatan biologi bab sel?",
+        "sent_at": "2026-12-07T19:40:00Z",
+        "is_read": true
+      },
+      {
+        "id": 11,
+        "sender": "contact",
+        "text": "Boleh, aku foto dulu ya",
+        "sent_at": "2026-12-07T19:55:00Z",
+        "is_read": true
+      },
+      {
+        "id": 12,
+        "sender": "me",
+        "text": "Makasih banyak!",
+        "sent_at": "2026-12-07T19:58:00Z",
+        "is_read": true
+      },
+      {
+        "id": 13,
+        "sender": "contact",
+        "text": "Udah aku kirim ke email kamu. Cek ya",
+        "sent_at": "2026-12-07T20:10:00Z",
+        "is_read": false
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "contact_id": 4,
+    "is_pinned": false,
+    "is_muted": true,
+    "messages": [
+      {
+        "id": 14,
+        "sender": "contact",
+        "text": "Latihan futsal dimajuin jam 3 sore",
+        "sent_at": "2026-12-07T15:20:00Z",
+        "is_read": false
+      },
+      {
+        "id": 15,
+        "sender": "contact",
+        "text": "Yang nggak bisa dateng kabarin ya",
+        "sent_at": "2026-12-07T15:30:00Z",
+        "is_read": false
+      },
+      {
+        "id": 16,
+        "sender": "contact",
+        "text": "Jangan lupa bawa sepatu futsal sendiri",
+        "sent_at": "2026-12-07T15:45:00Z",
+        "is_read": false
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "contact_id": 5,
+    "is_pinned": false,
+    "is_muted": false,
+    "messages": [
+      {
+        "id": 17,
+        "sender": "contact",
+        "text": "Rapat OSIS besok jam 10 di ruang OSIS",
+        "sent_at": "2026-12-06T11:30:00Z",
+        "is_read": true
+      },
+      {
+        "id": 18,
+        "sender": "contact",
+        "text": "Tolong bawa laporan dana pensi ya",
+        "sent_at": "2026-12-06T11:32:00Z",
+        "is_read": true
+      },
+      {
+        "id": 19,
+        "sender": "me",
+        "text": "Oke, laporannya sudah aku print. Sampai ketemu besok",
+        "sent_at": "2026-12-06T12:00:00Z",
+        "is_read": false
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "contact_id": 8,
+    "is_pinned": true,
+    "is_muted": false,
+    "messages": [
+      {
+        "id": 20,
+        "sender": "contact",
+        "text": "Lab komputer 2 dipakai untuk ujian praktik minggu depan.",
+        "sent_at": "2026-12-05T07:50:00Z",
+        "is_read": true
+      },
+      {
+        "id": 21,
+        "sender": "me",
+        "text": "Pak, kelas XI RPL 1 jadwalnya hari apa?",
+        "sent_at": "2026-12-05T08:05:00Z",
+        "is_read": true
+      },
+      {
+        "id": 22,
+        "sender": "contact",
+        "text": "Selasa jam pertama. Siapkan akun GitHub masing-masing.",
+        "sent_at": "2026-12-05T08:15:00Z",
+        "is_read": true
+      },
+      {
+        "id": 23,
+        "sender": "me",
+        "text": "Baik, Pak. Terima kasih",
+        "sent_at": "2026-12-05T08:20:00Z",
+        "is_read": true
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "contact_id": 6,
+    "is_pinned": false,
+    "is_muted": false,
+    "messages": [
+      {
+        "id": 24,
+        "sender": "contact",
+        "text": "Bro, charger laptopmu masih di tasku 😅",
+        "sent_at": "2026-12-08T09:50:00Z",
+        "is_read": true
+      },
+      {
+        "id": 25,
+        "sender": "me",
+        "text": "Wkwk pantesan aku cari nggak ketemu",
+        "sent_at": "2026-12-08T09:55:00Z",
+        "is_read": true
+      },
+      {
+        "id": 26,
+        "sender": "contact",
+        "text": "Besok aku balikin pas jam istirahat ya",
+        "sent_at": "2026-12-08T10:02:00Z",
+        "is_read": false
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "contact_id": 7,
+    "is_pinned": false,
+    "is_muted": false,
+    "messages": [
+      {
+        "id": 27,
+        "sender": "me",
+        "text": "Kak, buku Laskar Pelangi masih ada di perpus?",
+        "sent_at": "2026-12-04T15:10:00Z",
+        "is_read": true
+      },
+      {
+        "id": 28,
+        "sender": "contact",
+        "text": "Masih ada 2 eksemplar. Mau dipinjam?",
+        "sent_at": "2026-12-04T16:00:00Z",
+        "is_read": true
+      },
+      {
+        "id": 29,
+        "sender": "me",
+        "text": "Iya, aku ambil besok pagi ya",
+        "sent_at": "2026-12-04T16:20:00Z",
+        "is_read": true
+      },
+      {
+        "id": 30,
+        "sender": "contact",
+        "text": "Oke, aku simpankan satu",
+        "sent_at": "2026-12-04T16:30:00Z",
+        "is_read": true
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "contact_id": 9,
+    "is_pinned": false,
+    "is_muted": false,
+    "messages": [
+      {
+        "id": 31,
+        "sender": "me",
+        "text": "Selamat ulang tahun, Nis! 🎉",
+        "sent_at": "2026-12-03T18:30:00Z",
+        "is_read": true
+      },
+      {
+        "id": 32,
+        "sender": "contact",
+        "text": "Makasih banyak! 🥳",
+        "sent_at": "2026-12-03T18:45:00Z",
+        "is_read": true
+      },
+      {
+        "id": 33,
+        "sender": "me",
+        "text": "Traktirannya ditunggu di kantin ya",
+        "sent_at": "2026-12-03T19:00:00Z",
+        "is_read": true
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "contact_id": 10,
+    "is_pinned": false,
+    "is_muted": false,
+    "messages": [
+      {
+        "id": 34,
+        "sender": "contact",
+        "text": "Pendaftaran lomba web design ditutup tanggal 10",
+        "sent_at": "2026-12-01T09:20:00Z",
+        "is_read": true
+      },
+      {
+        "id": 35,
+        "sender": "me",
+        "text": "Oke, aku isi formulirnya hari ini",
+        "sent_at": "2026-12-01T09:45:00Z",
+        "is_read": true
+      },
+      {
+        "id": 36,
+        "sender": "contact",
+        "text": "Sip, nanti kita bagi tugas desain sama coding",
+        "sent_at": "2026-12-01T10:00:00Z",
+        "is_read": true
+      }
+    ]
+  }
+]

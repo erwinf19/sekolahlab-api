@@ -1129,6 +1129,1142 @@
     },
     {
       "method": "GET",
+      "path": "/menus",
+      "group": "Menu Kafe",
+      "title": "Daftar menu kafe",
+      "access": "Publik",
+      "phase": "Utama",
+      "desc": "Daftar minuman beserta harga (IDR) dan foto. Cari pada name, description. Filter: type (coffee/non-coffee), temperature (hot/iced), is_available (true/false). Sorting diizinkan: id, name, price. Contoh: /menus?type=coffee&sort=price&order=asc.",
+      "request": null,
+      "response": {
+        "success": true,
+        "message": "Data berhasil diambil.",
+        "data": [
+          {
+            "id": 1,
+            "name": "Espresso",
+            "slug": "espresso",
+            "type": "coffee",
+            "description": "Satu shot kopi pekat hasil ekstraksi mesin espresso, rasa kuat dengan crema di atasnya.",
+            "price": 18000,
+            "currency": "IDR",
+            "temperature": "hot",
+            "ingredients": [
+              "espresso"
+            ],
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1616388761741-a5936c6f61f6?auto=format&fit=crop&w=800&h=800&q=80"
+          },
+          {
+            "id": 2,
+            "name": "Cappuccino",
+            "slug": "cappuccino",
+            "type": "coffee",
+            "description": "Espresso dengan susu panas dan busa susu tebal, ditaburi bubuk kakao tipis.",
+            "price": 28000,
+            "currency": "IDR",
+            "temperature": "hot",
+            "ingredients": [
+              "espresso",
+              "susu segar",
+              "busa susu",
+              "bubuk kakao"
+            ],
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1762402519375-a29d7971a761?auto=format&fit=crop&w=800&h=800&q=80"
+          },
+          {
+            "id": 3,
+            "name": "Caffe Latte",
+            "slug": "caffe-latte",
+            "type": "coffee",
+            "description": "Espresso dengan banyak susu panas dan lapisan busa tipis, disajikan dengan latte art.",
+            "price": 30000,
+            "currency": "IDR",
+            "temperature": "hot",
+            "ingredients": [
+              "espresso",
+              "susu segar"
+            ],
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1512568400610-62da28bc8a13?auto=format&fit=crop&w=800&h=800&q=80"
+          },
+          {
+            "id": 4,
+            "name": "Americano",
+            "slug": "americano",
+            "type": "coffee",
+            "description": "Espresso yang dicampur air panas, kopi hitam ringan tanpa susu dan gula.",
+            "price": 22000,
+            "currency": "IDR",
+            "temperature": "hot",
+            "ingredients": [
+              "espresso",
+              "air panas"
+            ],
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1784044085099-6a0a83af8745?auto=format&fit=crop&w=800&h=800&q=80"
+          },
+          {
+            "id": 5,
+            "name": "Iced Vanilla Latte",
+            "slug": "iced-vanilla-latte",
+            "type": "coffee",
+            "description": "Espresso, susu dingin, dan sirup vanila dengan es batu. Manis dan menyegarkan.",
+            "price": 32000,
+            "currency": "IDR",
+            "temperature": "iced",
+            "ingredients": [
+              "espresso",
+              "susu segar",
+              "sirup vanila",
+              "es batu"
+            ],
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&h=800&q=80"
+          },
+          {
+            "id": 6,
+            "name": "Matcha Latte",
+            "slug": "matcha-latte",
+            "type": "non-coffee",
+            "description": "Bubuk teh hijau matcha dengan susu panas, rasa earthy yang lembut.",
+            "price": 32000,
+            "currency": "IDR",
+            "temperature": "hot",
+            "ingredients": [
+              "matcha",
+              "susu segar",
+              "gula cair"
+            ],
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1766426910014-63a302fa137e?auto=format&fit=crop&w=800&h=800&q=80"
+          },
+          {
+            "id": 7,
+            "name": "Hot Chocolate",
+            "slug": "hot-chocolate",
+            "type": "non-coffee",
+            "description": "Cokelat leleh dengan susu panas, kental dan creamy.",
+            "price": 27000,
+            "currency": "IDR",
+            "temperature": "hot",
+            "ingredients": [
+              "cokelat",
+              "susu segar",
+              "gula"
+            ],
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1762411238451-b90dd1c74238?auto=format&fit=crop&w=800&h=800&q=80"
+          },
+          {
+            "id": 8,
+            "name": "Lime Iced Tea",
+            "slug": "lime-iced-tea",
+            "type": "non-coffee",
+            "description": "Teh seduh dingin dengan perasan jeruk nipis, daun mint, dan es batu.",
+            "price": 20000,
+            "currency": "IDR",
+            "temperature": "iced",
+            "ingredients": [
+              "teh hitam",
+              "jeruk nipis",
+              "daun mint",
+              "gula cair",
+              "es batu"
+            ],
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=800&h=800&q=80"
+          },
+          {
+            "id": 9,
+            "name": "Strawberry Smoothie",
+            "slug": "strawberry-smoothie",
+            "type": "non-coffee",
+            "description": "Stroberi segar diblender dengan yogurt dan es, segar dan sedikit asam.",
+            "price": 30000,
+            "currency": "IDR",
+            "temperature": "iced",
+            "ingredients": [
+              "stroberi",
+              "yogurt",
+              "madu",
+              "es batu"
+            ],
+            "is_available": false,
+            "image_url": "https://images.unsplash.com/photo-1778449270573-9edadaba81e6?auto=format&fit=crop&w=800&h=800&q=80"
+          },
+          {
+            "id": 10,
+            "name": "Lemonade",
+            "slug": "lemonade",
+            "type": "non-coffee",
+            "description": "Perasan lemon segar dengan air dingin, gula cair, dan es batu.",
+            "price": 22000,
+            "currency": "IDR",
+            "temperature": "iced",
+            "ingredients": [
+              "lemon",
+              "air",
+              "gula cair",
+              "es batu"
+            ],
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1623084921164-4a8c5c37a912?auto=format&fit=crop&w=800&h=800&q=80"
+          }
+        ],
+        "meta": {
+          "page": 1,
+          "limit": 10,
+          "total": 10,
+          "total_pages": 1
+        }
+      },
+      "status": 200,
+      "errors": "400, 500"
+    },
+    {
+      "method": "GET",
+      "path": "/menus/:id",
+      "group": "Menu Kafe",
+      "title": "Detail menu kafe",
+      "access": "Publik",
+      "phase": "Utama",
+      "desc": "Detail satu minuman berdasarkan ID integer positif: tipe, deskripsi, harga, suhu penyajian, bahan, ketersediaan, dan foto. Data tidak ditemukan menghasilkan 404.",
+      "request": null,
+      "response": {
+        "success": true,
+        "message": "Data berhasil diambil.",
+        "data": {
+          "id": 1,
+          "name": "Espresso",
+          "slug": "espresso",
+          "type": "coffee",
+          "description": "Satu shot kopi pekat hasil ekstraksi mesin espresso, rasa kuat dengan crema di atasnya.",
+          "price": 18000,
+          "currency": "IDR",
+          "temperature": "hot",
+          "ingredients": [
+            "espresso"
+          ],
+          "is_available": true,
+          "image_url": "https://images.unsplash.com/photo-1616388761741-a5936c6f61f6?auto=format&fit=crop&w=800&h=800&q=80"
+        }
+      },
+      "status": 200,
+      "errors": "400, 404, 500"
+    },
+    {
+      "method": "GET",
+      "path": "/bakeries",
+      "group": "Cake & Bakery",
+      "title": "Daftar cake & bakery",
+      "access": "Publik",
+      "phase": "Utama",
+      "desc": "Daftar cake dan roti beserta harga (IDR) dan foto. Cari pada name, description. Filter: type (cake/bakery), unit (slice/pcs/cup), is_available (true/false). Sorting diizinkan: id, name, price. Contoh: /bakeries?type=cake&sort=price&order=asc.",
+      "request": null,
+      "response": {
+        "success": true,
+        "message": "Data berhasil diambil.",
+        "data": [
+          {
+            "id": 1,
+            "name": "Blueberry Cheesecake",
+            "slug": "blueberry-cheesecake",
+            "type": "cake",
+            "description": "Cheesecake lembut dengan dasar biskuit renyah dan topping blueberry segar.",
+            "price": 38000,
+            "currency": "IDR",
+            "unit": "slice",
+            "ingredients": [
+              "keju krim",
+              "biskuit",
+              "mentega",
+              "telur",
+              "blueberry"
+            ],
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1702925614886-50ad13c88d3f?auto=format&fit=crop&w=800&h=800&q=80"
+          },
+          {
+            "id": 2,
+            "name": "Chocolate Fudge Cake",
+            "slug": "chocolate-fudge-cake",
+            "type": "cake",
+            "description": "Kue cokelat berlapis dengan krim fudge cokelat, padat dan moist.",
+            "price": 35000,
+            "currency": "IDR",
+            "unit": "slice",
+            "ingredients": [
+              "cokelat",
+              "tepung terigu",
+              "telur",
+              "mentega",
+              "gula"
+            ],
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1517427294546-5aa121f68e8a?auto=format&fit=crop&w=800&h=800&q=80"
+          },
+          {
+            "id": 3,
+            "name": "Red Velvet Cake",
+            "slug": "red-velvet-cake",
+            "type": "cake",
+            "description": "Kue red velvet berlapis cream cheese frosting, lembut dengan rasa kakao ringan.",
+            "price": 36000,
+            "currency": "IDR",
+            "unit": "slice",
+            "ingredients": [
+              "tepung terigu",
+              "kakao",
+              "buttermilk",
+              "keju krim",
+              "gula"
+            ],
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1560172797-c656dbab1a39?auto=format&fit=crop&w=800&h=800&q=80"
+          },
+          {
+            "id": 4,
+            "name": "Tiramisu",
+            "slug": "tiramisu",
+            "type": "cake",
+            "description": "Lapisan savoiardi yang direndam espresso dan krim mascarpone, ditaburi bubuk kakao.",
+            "price": 40000,
+            "currency": "IDR",
+            "unit": "cup",
+            "ingredients": [
+              "savoiardi",
+              "espresso",
+              "mascarpone",
+              "telur",
+              "bubuk kakao"
+            ],
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1766232333746-b0a2697d6d0d?auto=format&fit=crop&w=800&h=800&q=80"
+          },
+          {
+            "id": 5,
+            "name": "Carrot Cake",
+            "slug": "carrot-cake",
+            "type": "cake",
+            "description": "Kue wortel berempah dengan cream cheese frosting dan taburan kacang pecan.",
+            "price": 34000,
+            "currency": "IDR",
+            "unit": "slice",
+            "ingredients": [
+              "wortel",
+              "tepung terigu",
+              "kayu manis",
+              "keju krim",
+              "kacang pecan"
+            ],
+            "is_available": false,
+            "image_url": "https://images.unsplash.com/photo-1790410971452-99a937a24995?auto=format&fit=crop&w=800&h=800&q=80"
+          },
+          {
+            "id": 6,
+            "name": "Butter Croissant",
+            "slug": "butter-croissant",
+            "type": "bakery",
+            "description": "Croissant berlapis-lapis dengan mentega, renyah di luar dan lembut di dalam.",
+            "price": 25000,
+            "currency": "IDR",
+            "unit": "pcs",
+            "ingredients": [
+              "tepung terigu",
+              "mentega",
+              "ragi",
+              "susu",
+              "gula"
+            ],
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1681218079567-35aef7c8e7e4?auto=format&fit=crop&w=800&h=800&q=80"
+          },
+          {
+            "id": 7,
+            "name": "Cinnamon Roll",
+            "slug": "cinnamon-roll",
+            "type": "bakery",
+            "description": "Roti gulung kayu manis dengan glaze gula manis dan ceri di atasnya.",
+            "price": 27000,
+            "currency": "IDR",
+            "unit": "pcs",
+            "ingredients": [
+              "tepung terigu",
+              "kayu manis",
+              "gula palem",
+              "mentega",
+              "gula halus"
+            ],
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1786052596281-63149bee7ad5?auto=format&fit=crop&w=800&h=800&q=80"
+          },
+          {
+            "id": 8,
+            "name": "Blueberry Muffin",
+            "slug": "blueberry-muffin",
+            "type": "bakery",
+            "description": "Muffin lembut dengan blueberry utuh dan taburan gula di atasnya.",
+            "price": 22000,
+            "currency": "IDR",
+            "unit": "pcs",
+            "ingredients": [
+              "tepung terigu",
+              "blueberry",
+              "telur",
+              "susu",
+              "gula"
+            ],
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1767634480773-37e4b962fa1d?auto=format&fit=crop&w=800&h=800&q=80"
+          },
+          {
+            "id": 9,
+            "name": "Strawberry Sprinkle Donut",
+            "slug": "strawberry-sprinkle-donut",
+            "type": "bakery",
+            "description": "Donat empuk berlapis glaze stroberi dengan taburan sprinkle warna-warni.",
+            "price": 15000,
+            "currency": "IDR",
+            "unit": "pcs",
+            "ingredients": [
+              "tepung terigu",
+              "ragi",
+              "glaze stroberi",
+              "sprinkle",
+              "gula"
+            ],
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1783171375542-444b30048e52?auto=format&fit=crop&w=800&h=800&q=80"
+          },
+          {
+            "id": 10,
+            "name": "Banana Bread",
+            "slug": "banana-bread",
+            "type": "bakery",
+            "description": "Roti pisang lembut dengan irisan pisang karamel dan siraman glaze.",
+            "price": 24000,
+            "currency": "IDR",
+            "unit": "slice",
+            "ingredients": [
+              "pisang",
+              "tepung terigu",
+              "telur",
+              "mentega",
+              "gula palem"
+            ],
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1675712841671-cbcbe2c84103?auto=format&fit=crop&w=800&h=800&q=80"
+          }
+        ],
+        "meta": {
+          "page": 1,
+          "limit": 10,
+          "total": 10,
+          "total_pages": 1
+        }
+      },
+      "status": 200,
+      "errors": "400, 500"
+    },
+    {
+      "method": "GET",
+      "path": "/bakeries/:id",
+      "group": "Cake & Bakery",
+      "title": "Detail cake & bakery",
+      "access": "Publik",
+      "phase": "Utama",
+      "desc": "Detail satu item berdasarkan ID integer positif: tipe, deskripsi, harga, satuan, bahan, ketersediaan, dan foto. Data tidak ditemukan menghasilkan 404.",
+      "request": null,
+      "response": {
+        "success": true,
+        "message": "Data berhasil diambil.",
+        "data": {
+          "id": 1,
+          "name": "Blueberry Cheesecake",
+          "slug": "blueberry-cheesecake",
+          "type": "cake",
+          "description": "Cheesecake lembut dengan dasar biskuit renyah dan topping blueberry segar.",
+          "price": 38000,
+          "currency": "IDR",
+          "unit": "slice",
+          "ingredients": [
+            "keju krim",
+            "biskuit",
+            "mentega",
+            "telur",
+            "blueberry"
+          ],
+          "is_available": true,
+          "image_url": "https://images.unsplash.com/photo-1702925614886-50ad13c88d3f?auto=format&fit=crop&w=800&h=800&q=80"
+        }
+      },
+      "status": 200,
+      "errors": "400, 404, 500"
+    },
+    {
+      "method": "GET",
+      "path": "/comics",
+      "group": "Komik",
+      "title": "Daftar komik",
+      "access": "Publik",
+      "phase": "Utama",
+      "desc": "Daftar komik fiktif beserta harga (IDR) dan gambar sampul ilustrasi. Cari pada title, author. Filter: type (manga/comic), genre (action/adventure/fantasy/mystery/slice-of-life), is_available (true/false). Sorting diizinkan: id, title, price, published_year, rating. Contoh: /comics?type=manga&sort=rating&order=desc.",
+      "request": null,
+      "response": {
+        "success": true,
+        "message": "Data berhasil diambil.",
+        "data": [
+          {
+            "id": 1,
+            "title": "Gerbang Danau Merah",
+            "slug": "gerbang-danau-merah",
+            "type": "manga",
+            "genre": "fantasy",
+            "author": "Sora Hanabira",
+            "synopsis": "Seorang gadis menemukan gerbang torii di tengah danau yang hanya muncul saat kabut turun, dan membawanya ke dunia roh.",
+            "price": 45000,
+            "currency": "IDR",
+            "pages": 192,
+            "published_year": 2023,
+            "rating": 4.6,
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1492571350019-22de08371fd3?auto=format&fit=crop&w=600&h=800&q=80"
+          },
+          {
+            "id": 2,
+            "title": "Naga Kembar Kuil Senja",
+            "slug": "naga-kembar-kuil-senja",
+            "type": "manga",
+            "genre": "action",
+            "author": "Ren Takigawa",
+            "synopsis": "Dua pendekar muda harus menyegel kembali sepasang naga yang terbangun dari lukisan kuil tua.",
+            "price": 48000,
+            "currency": "IDR",
+            "pages": 208,
+            "published_year": 2024,
+            "rating": 4.8,
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1723242017542-6273e0115435?auto=format&fit=crop&w=600&h=800&q=80"
+          },
+          {
+            "id": 3,
+            "title": "Langit di Atas Fuji",
+            "slug": "langit-di-atas-fuji",
+            "type": "manga",
+            "genre": "slice-of-life",
+            "author": "Aiko Minase",
+            "synopsis": "Kisah tenang seorang fotografer muda yang pindah ke kota kecil di kaki gunung dan belajar mengenal tetangganya.",
+            "price": 42000,
+            "currency": "IDR",
+            "pages": 176,
+            "published_year": 2022,
+            "rating": 4.3,
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=600&h=800&q=80"
+          },
+          {
+            "id": 4,
+            "title": "Pagoda Bulan Purnama",
+            "slug": "pagoda-bulan-purnama",
+            "type": "manga",
+            "genre": "mystery",
+            "author": "Kenji Asahara",
+            "synopsis": "Setiap bulan purnama, satu lonceng hilang dari pagoda kota. Seorang siswa SMA mencoba memecahkan teka-tekinya.",
+            "price": 46000,
+            "currency": "IDR",
+            "pages": 200,
+            "published_year": 2025,
+            "rating": 4.5,
+            "is_available": false,
+            "image_url": "https://images.unsplash.com/photo-1684872305836-09407deaea40?auto=format&fit=crop&w=600&h=800&q=80"
+          },
+          {
+            "id": 5,
+            "title": "Musafir Jalan Lama",
+            "slug": "musafir-jalan-lama",
+            "type": "manga",
+            "genre": "adventure",
+            "author": "Haru Shirakawa",
+            "synopsis": "Seorang pelukis keliling menempuh perjalanan panjang dari kota ke kota, mengumpulkan cerita di setiap persinggahan.",
+            "price": 44000,
+            "currency": "IDR",
+            "pages": 184,
+            "published_year": 2021,
+            "rating": 4.2,
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1585157603822-6ea06da9a49a?auto=format&fit=crop&w=600&h=800&q=80"
+          },
+          {
+            "id": 6,
+            "title": "Detektif Lorong Hitam",
+            "slug": "detektif-lorong-hitam",
+            "type": "comic",
+            "genre": "mystery",
+            "author": "Bima Prasetya",
+            "synopsis": "Detektif swasta menyusuri gang-gang gelap kota untuk mengungkap jaringan pencuri lukisan.",
+            "price": 55000,
+            "currency": "IDR",
+            "pages": 96,
+            "published_year": 2024,
+            "rating": 4.4,
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1772571125357-a31883e24d3c?auto=format&fit=crop&w=600&h=800&q=80"
+          },
+          {
+            "id": 7,
+            "title": "Penjaga Samudra",
+            "slug": "penjaga-samudra",
+            "type": "comic",
+            "genre": "fantasy",
+            "author": "Laras Wulandari",
+            "synopsis": "Seekor ikan raksasa penjaga laut kehilangan sisik ajaibnya, dan seorang anak nelayan berjanji menemukannya kembali.",
+            "price": 52000,
+            "currency": "IDR",
+            "pages": 88,
+            "published_year": 2023,
+            "rating": 4.7,
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1763748999122-50b96fee064a?auto=format&fit=crop&w=600&h=800&q=80"
+          },
+          {
+            "id": 8,
+            "title": "Penjelajah Tiga Puncak",
+            "slug": "penjelajah-tiga-puncak",
+            "type": "comic",
+            "genre": "adventure",
+            "author": "Dimas Arya",
+            "synopsis": "Tiga sahabat mendaki tiga gunung misterius untuk mencari peta kuno yang terbagi menjadi tiga bagian.",
+            "price": 50000,
+            "currency": "IDR",
+            "pages": 104,
+            "published_year": 2022,
+            "rating": 4.1,
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1614556859483-88c323e4aa01?auto=format&fit=crop&w=600&h=800&q=80"
+          },
+          {
+            "id": 9,
+            "title": "Buku Sketsa Raka",
+            "slug": "buku-sketsa-raka",
+            "type": "comic",
+            "genre": "slice-of-life",
+            "author": "Nadia Kirana",
+            "synopsis": "Raka, siswa pendiam, menuangkan kehidupan sekolahnya ke dalam buku sketsa yang suatu hari ditemukan teman sekelasnya.",
+            "price": 48000,
+            "currency": "IDR",
+            "pages": 80,
+            "published_year": 2025,
+            "rating": 4.6,
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1567333860476-cd5fff1d92f8?auto=format&fit=crop&w=600&h=800&q=80"
+          },
+          {
+            "id": 10,
+            "title": "Ratu Bulan Spiral",
+            "slug": "ratu-bulan-spiral",
+            "type": "comic",
+            "genre": "action",
+            "author": "Yoga Saputra",
+            "synopsis": "Ratu dari kerajaan di bulan turun ke bumi untuk menghentikan pasukan bayangan yang mencuri cahaya bintang.",
+            "price": 56000,
+            "currency": "IDR",
+            "pages": 112,
+            "published_year": 2026,
+            "rating": 4,
+            "is_available": true,
+            "image_url": "https://images.unsplash.com/photo-1789822348533-7fd5bbd72051?auto=format&fit=crop&w=600&h=800&q=80"
+          }
+        ],
+        "meta": {
+          "page": 1,
+          "limit": 10,
+          "total": 10,
+          "total_pages": 1
+        }
+      },
+      "status": 200,
+      "errors": "400, 500"
+    },
+    {
+      "method": "GET",
+      "path": "/comics/:id",
+      "group": "Komik",
+      "title": "Detail komik",
+      "access": "Publik",
+      "phase": "Utama",
+      "desc": "Detail satu komik berdasarkan ID integer positif: tipe, genre, penulis, sinopsis, harga, jumlah halaman, tahun terbit, rating, ketersediaan, dan sampul. Data tidak ditemukan menghasilkan 404.",
+      "request": null,
+      "response": {
+        "success": true,
+        "message": "Data berhasil diambil.",
+        "data": {
+          "id": 1,
+          "title": "Gerbang Danau Merah",
+          "slug": "gerbang-danau-merah",
+          "type": "manga",
+          "genre": "fantasy",
+          "author": "Sora Hanabira",
+          "synopsis": "Seorang gadis menemukan gerbang torii di tengah danau yang hanya muncul saat kabut turun, dan membawanya ke dunia roh.",
+          "price": 45000,
+          "currency": "IDR",
+          "pages": 192,
+          "published_year": 2023,
+          "rating": 4.6,
+          "is_available": true,
+          "image_url": "https://images.unsplash.com/photo-1492571350019-22de08371fd3?auto=format&fit=crop&w=600&h=800&q=80"
+        }
+      },
+      "status": 200,
+      "errors": "400, 404, 500"
+    },
+    {
+      "method": "GET",
+      "path": "/contacts",
+      "group": "Chat",
+      "title": "Daftar kontak",
+      "access": "Publik",
+      "phase": "Utama",
+      "desc": "Daftar kontak untuk halaman kontak aplikasi chat. Cari pada name, phone. Filter: status (online/offline), is_favorite (true/false). Sorting diizinkan: id, name. Contoh: /contacts?sort=name&order=asc.",
+      "request": null,
+      "response": {
+        "success": true,
+        "message": "Data berhasil diambil.",
+        "data": [
+          {
+            "id": 1,
+            "name": "Rizal Fadillah",
+            "phone": "+62 812-0000-0001",
+            "about": "Teman sekelas XI RPL 1. Suka ngoding dan main futsal.",
+            "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-001",
+            "status": "online",
+            "last_seen_at": null,
+            "is_favorite": true
+          },
+          {
+            "id": 2,
+            "name": "Salsabila Nur",
+            "phone": "+62 812-0000-0002",
+            "about": "Sekretaris kelas. Catatan lengkap ada di aku 📒",
+            "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-002",
+            "status": "offline",
+            "last_seen_at": "2026-12-07T20:15:00Z",
+            "is_favorite": true
+          },
+          {
+            "id": 3,
+            "name": "Bu Ratih Kusuma",
+            "phone": "+62 812-0000-0003",
+            "about": "Guru Bahasa Indonesia. Pesan dibalas pada jam kerja.",
+            "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-003",
+            "status": "offline",
+            "last_seen_at": "2026-12-08T07:45:00Z",
+            "is_favorite": false
+          },
+          {
+            "id": 4,
+            "name": "Fikri Hamdani",
+            "phone": "+62 812-0000-0004",
+            "about": "Kapten tim futsal sekolah ⚽",
+            "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-004",
+            "status": "offline",
+            "last_seen_at": "2026-12-07T16:00:00Z",
+            "is_favorite": false
+          },
+          {
+            "id": 5,
+            "name": "Indah Permatasari",
+            "phone": "+62 812-0000-0005",
+            "about": "Ketua OSIS 2026/2027.",
+            "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-005",
+            "status": "online",
+            "last_seen_at": null,
+            "is_favorite": true
+          },
+          {
+            "id": 6,
+            "name": "Kevin Tanoto",
+            "phone": "+62 812-0000-0006",
+            "about": "Teman sebangku. Sering lupa bawa charger.",
+            "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-006",
+            "status": "online",
+            "last_seen_at": null,
+            "is_favorite": false
+          },
+          {
+            "id": 7,
+            "name": "Melati Anggun",
+            "phone": "+62 812-0000-0007",
+            "about": "Petugas perpustakaan siswa 📚",
+            "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-007",
+            "status": "offline",
+            "last_seen_at": "2026-12-04T17:00:00Z",
+            "is_favorite": false
+          },
+          {
+            "id": 8,
+            "name": "Pak Hendra Gunawan",
+            "phone": "+62 812-0000-0008",
+            "about": "Guru Produktif RPL dan pengelola lab komputer.",
+            "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-008",
+            "status": "offline",
+            "last_seen_at": "2026-12-05T09:00:00Z",
+            "is_favorite": false
+          },
+          {
+            "id": 9,
+            "name": "Anisa Febrianti",
+            "phone": "+62 812-0000-0009",
+            "about": "Anggota ekskul paduan suara 🎶",
+            "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-009",
+            "status": "offline",
+            "last_seen_at": "2026-12-03T21:30:00Z",
+            "is_favorite": false
+          },
+          {
+            "id": 10,
+            "name": "Bayu Samudra",
+            "phone": "+62 812-0000-0010",
+            "about": "Tim lomba web design.",
+            "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-010",
+            "status": "offline",
+            "last_seen_at": "2026-12-01T11:00:00Z",
+            "is_favorite": false
+          }
+        ],
+        "meta": {
+          "page": 1,
+          "limit": 10,
+          "total": 12,
+          "total_pages": 2
+        }
+      },
+      "status": 200,
+      "errors": "400, 500"
+    },
+    {
+      "method": "GET",
+      "path": "/contacts/:id",
+      "group": "Chat",
+      "title": "Detail kontak",
+      "access": "Publik",
+      "phase": "Utama",
+      "desc": "Profil satu kontak berdasarkan ID integer positif: nomor, status, terakhir dilihat, bio, dan avatar. Data tidak ditemukan menghasilkan 404.",
+      "request": null,
+      "response": {
+        "success": true,
+        "message": "Data berhasil diambil.",
+        "data": {
+          "id": 1,
+          "name": "Rizal Fadillah",
+          "phone": "+62 812-0000-0001",
+          "about": "Teman sekelas XI RPL 1. Suka ngoding dan main futsal.",
+          "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-001",
+          "status": "online",
+          "last_seen_at": null,
+          "is_favorite": true
+        }
+      },
+      "status": 200,
+      "errors": "400, 404, 500"
+    },
+    {
+      "method": "GET",
+      "path": "/chats",
+      "group": "Chat",
+      "title": "Daftar percakapan",
+      "access": "Publik",
+      "phase": "Utama",
+      "desc": "Daftar percakapan untuk halaman chat, dilihat dari sudut pandang satu pengguna demo. Setiap item memuat kartu kontak, pesan terakhir, dan unread_count; tanpa isi pesan lengkap. Default diurutkan dari pesan terbaru (updated_at desc). Cari pada nama kontak dan teks pesan terakhir. Filter: is_pinned, is_muted (true/false). Sorting diizinkan: id, updated_at, unread_count.",
+      "request": null,
+      "response": {
+        "success": true,
+        "message": "Data berhasil diambil.",
+        "data": [
+          {
+            "id": 7,
+            "contact": {
+              "id": 6,
+              "name": "Kevin Tanoto",
+              "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-006",
+              "status": "online"
+            },
+            "last_message": {
+              "id": 26,
+              "sender": "contact",
+              "text": "Besok aku balikin pas jam istirahat ya",
+              "sent_at": "2026-12-08T10:02:00Z",
+              "is_read": false
+            },
+            "unread_count": 1,
+            "is_pinned": false,
+            "is_muted": false,
+            "updated_at": "2026-12-08T10:02:00Z"
+          },
+          {
+            "id": 1,
+            "contact": {
+              "id": 1,
+              "name": "Rizal Fadillah",
+              "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-001",
+              "status": "online"
+            },
+            "last_message": {
+              "id": 5,
+              "sender": "contact",
+              "text": "Deadline Jumat jam 12 siang ya, jangan lupa 🙏",
+              "sent_at": "2026-12-08T09:15:00Z",
+              "is_read": false
+            },
+            "unread_count": 2,
+            "is_pinned": false,
+            "is_muted": false,
+            "updated_at": "2026-12-08T09:15:00Z"
+          },
+          {
+            "id": 2,
+            "contact": {
+              "id": 3,
+              "name": "Bu Ratih Kusuma",
+              "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-003",
+              "status": "offline"
+            },
+            "last_message": {
+              "id": 9,
+              "sender": "me",
+              "text": "Siap, terima kasih Bu 🙏",
+              "sent_at": "2026-12-08T07:30:00Z",
+              "is_read": true
+            },
+            "unread_count": 0,
+            "is_pinned": true,
+            "is_muted": false,
+            "updated_at": "2026-12-08T07:30:00Z"
+          },
+          {
+            "id": 3,
+            "contact": {
+              "id": 2,
+              "name": "Salsabila Nur",
+              "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-002",
+              "status": "offline"
+            },
+            "last_message": {
+              "id": 13,
+              "sender": "contact",
+              "text": "Udah aku kirim ke email kamu. Cek ya",
+              "sent_at": "2026-12-07T20:10:00Z",
+              "is_read": false
+            },
+            "unread_count": 1,
+            "is_pinned": false,
+            "is_muted": false,
+            "updated_at": "2026-12-07T20:10:00Z"
+          },
+          {
+            "id": 4,
+            "contact": {
+              "id": 4,
+              "name": "Fikri Hamdani",
+              "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-004",
+              "status": "offline"
+            },
+            "last_message": {
+              "id": 16,
+              "sender": "contact",
+              "text": "Jangan lupa bawa sepatu futsal sendiri",
+              "sent_at": "2026-12-07T15:45:00Z",
+              "is_read": false
+            },
+            "unread_count": 3,
+            "is_pinned": false,
+            "is_muted": true,
+            "updated_at": "2026-12-07T15:45:00Z"
+          },
+          {
+            "id": 5,
+            "contact": {
+              "id": 5,
+              "name": "Indah Permatasari",
+              "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-005",
+              "status": "online"
+            },
+            "last_message": {
+              "id": 19,
+              "sender": "me",
+              "text": "Oke, laporannya sudah aku print. Sampai ketemu besok",
+              "sent_at": "2026-12-06T12:00:00Z",
+              "is_read": false
+            },
+            "unread_count": 0,
+            "is_pinned": false,
+            "is_muted": false,
+            "updated_at": "2026-12-06T12:00:00Z"
+          },
+          {
+            "id": 6,
+            "contact": {
+              "id": 8,
+              "name": "Pak Hendra Gunawan",
+              "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-008",
+              "status": "offline"
+            },
+            "last_message": {
+              "id": 23,
+              "sender": "me",
+              "text": "Baik, Pak. Terima kasih",
+              "sent_at": "2026-12-05T08:20:00Z",
+              "is_read": true
+            },
+            "unread_count": 0,
+            "is_pinned": true,
+            "is_muted": false,
+            "updated_at": "2026-12-05T08:20:00Z"
+          },
+          {
+            "id": 8,
+            "contact": {
+              "id": 7,
+              "name": "Melati Anggun",
+              "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-007",
+              "status": "offline"
+            },
+            "last_message": {
+              "id": 30,
+              "sender": "contact",
+              "text": "Oke, aku simpankan satu",
+              "sent_at": "2026-12-04T16:30:00Z",
+              "is_read": true
+            },
+            "unread_count": 0,
+            "is_pinned": false,
+            "is_muted": false,
+            "updated_at": "2026-12-04T16:30:00Z"
+          },
+          {
+            "id": 9,
+            "contact": {
+              "id": 9,
+              "name": "Anisa Febrianti",
+              "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-009",
+              "status": "offline"
+            },
+            "last_message": {
+              "id": 33,
+              "sender": "me",
+              "text": "Traktirannya ditunggu di kantin ya",
+              "sent_at": "2026-12-03T19:00:00Z",
+              "is_read": true
+            },
+            "unread_count": 0,
+            "is_pinned": false,
+            "is_muted": false,
+            "updated_at": "2026-12-03T19:00:00Z"
+          },
+          {
+            "id": 10,
+            "contact": {
+              "id": 10,
+              "name": "Bayu Samudra",
+              "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-010",
+              "status": "offline"
+            },
+            "last_message": {
+              "id": 36,
+              "sender": "contact",
+              "text": "Sip, nanti kita bagi tugas desain sama coding",
+              "sent_at": "2026-12-01T10:00:00Z",
+              "is_read": true
+            },
+            "unread_count": 0,
+            "is_pinned": false,
+            "is_muted": false,
+            "updated_at": "2026-12-01T10:00:00Z"
+          }
+        ],
+        "meta": {
+          "page": 1,
+          "limit": 10,
+          "total": 10,
+          "total_pages": 1
+        }
+      },
+      "status": 200,
+      "errors": "400, 500"
+    },
+    {
+      "method": "GET",
+      "path": "/chats/:id",
+      "group": "Chat",
+      "title": "Detail percakapan",
+      "access": "Publik",
+      "phase": "Utama",
+      "desc": "Satu percakapan berdasarkan ID integer positif: profil kontak lengkap dan semua pesan, urut dari yang terlama. sender bernilai me (pesan sendiri, tampil di kanan) atau contact (tampil di kiri). Data tidak ditemukan menghasilkan 404.",
+      "request": null,
+      "response": {
+        "success": true,
+        "message": "Data berhasil diambil.",
+        "data": {
+          "id": 1,
+          "contact": {
+            "id": 1,
+            "name": "Rizal Fadillah",
+            "phone": "+62 812-0000-0001",
+            "about": "Teman sekelas XI RPL 1. Suka ngoding dan main futsal.",
+            "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-001",
+            "status": "online",
+            "last_seen_at": null,
+            "is_favorite": true
+          },
+          "unread_count": 2,
+          "is_pinned": false,
+          "is_muted": false,
+          "updated_at": "2026-12-08T09:15:00Z",
+          "messages": [
+            {
+              "id": 1,
+              "sender": "me",
+              "text": "Zal, tugas kelompok PBO udah sampai mana?",
+              "sent_at": "2026-12-08T08:40:00Z",
+              "is_read": true
+            },
+            {
+              "id": 2,
+              "sender": "contact",
+              "text": "Class diagram udah jadi, tinggal codingnya",
+              "sent_at": "2026-12-08T08:52:00Z",
+              "is_read": true
+            },
+            {
+              "id": 3,
+              "sender": "me",
+              "text": "Oke, aku kerjain bagian login ya",
+              "sent_at": "2026-12-08T08:55:00Z",
+              "is_read": true
+            },
+            {
+              "id": 4,
+              "sender": "contact",
+              "text": "Siap. Nanti push ke repo kelompok aja",
+              "sent_at": "2026-12-08T09:10:00Z",
+              "is_read": false
+            },
+            {
+              "id": 5,
+              "sender": "contact",
+              "text": "Deadline Jumat jam 12 siang ya, jangan lupa 🙏",
+              "sent_at": "2026-12-08T09:15:00Z",
+              "is_read": false
+            }
+          ]
+        }
+      },
+      "status": 200,
+      "errors": "400, 404, 500"
+    },
+    {
+      "method": "GET",
       "path": "/health",
       "group": "Sistem",
       "title": "Status API",

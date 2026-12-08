@@ -1,5 +1,7 @@
 const { ApiError } = require('../lib/http');
 const { integerString } = require('../lib/validation');
+// Read a field, allowing dotted paths such as contact.name.
+const pick = (row, field) => field.split('.').reduce((value, key) => value?.[key], row);
 function list(rows, query, config) {
   const allowed = new Set(['page', 'limit', 'search', 'sort', 'order', ...Object.keys(config.filters)]);
   const errors = Object.create(null);
@@ -25,7 +27,7 @@ function list(rows, query, config) {
     if (rule === 'id' ? !integerString(query[field]) : !rule.includes(query[field])) errors[field] = ['Nilai filter tidak valid.'];
   }
   if (Object.keys(errors).length) throw new ApiError(400, 'Query tidak valid.', errors);
-  let result = rows.filter(row => !search || config.search.some(field => row[field].toLowerCase().includes(search)));
+  let result = rows.filter(row => !search || config.search.some(field => String(pick(row, field) ?? '').toLowerCase().includes(search)));
   for (const field of Object.keys(config.filters)) {
     if (query[field] === undefined) continue;
     result = result.filter(row => field === 'subject_id' ? row.subject_ids.includes(Number(query[field])) : String(row[field]) === query[field]);

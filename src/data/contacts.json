@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Rizal Fadillah",
+    "phone": "+62 812-0000-0001",
+    "about": "Teman sekelas XI RPL 1. Suka ngoding dan main futsal.",
+    "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-001",
+    "status": "online",
+    "last_seen_at": null,
+    "is_favorite": true
+  },
+  {
+    "id": 2,
+    "name": "Salsabila Nur",
+    "phone": "+62 812-0000-0002",
+    "about": "Sekretaris kelas. Catatan lengkap ada di aku 📒",
+    "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-002",
+    "status": "offline",
+    "last_seen_at": "2026-12-07T20:15:00Z",
+    "is_favorite": true
+  },
+  {
+    "id": 3,
+    "name": "Bu Ratih Kusuma",
+    "phone": "+62 812-0000-0003",
+    "about": "Guru Bahasa Indonesia. Pesan dibalas pada jam kerja.",
+    "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-003",
+    "status": "offline",
+    "last_seen_at": "2026-12-08T07:45:00Z",
+    "is_favorite": false
+  },
+  {
+    "id": 4,
+    "name": "Fikri Hamdani",
+    "phone": "+62 812-0000-0004",
+    "about": "Kapten tim futsal sekolah ⚽",
+    "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-004",
+    "status": "offline",
+    "last_seen_at": "2026-12-07T16:00:00Z",
+    "is_favorite": false
+  },
+  {
+    "id": 5,
+    "name": "Indah Permatasari",
+    "phone": "+62 812-0000-0005",
+    "about": "Ketua OSIS 2026/2027.",
+    "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-005",
+    "status": "online",
+    "last_seen_at": null,
+    "is_favorite": true
+  },
+  {
+    "id": 6,
+    "name": "Kevin Tanoto",
+    "phone": "+62 812-0000-0006",
+    "about": "Teman sebangku. Sering lupa bawa charger.",
+    "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-006",
+    "status": "online",
+    "last_seen_at": null,
+    "is_favorite": false
+  },
+  {
+    "id": 7,
+    "name": "Melati Anggun",
+    "phone": "+62 812-0000-0007",
+    "about": "Petugas perpustakaan siswa 📚",
+    "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-007",
+    "status": "offline",
+    "last_seen_at": "2026-12-04T17:00:00Z",
+    "is_favorite": false
+  },
+  {
+    "id": 8,
+    "name": "Pak Hendra Gunawan",
+    "phone": "+62 812-0000-0008",
+    "about": "Guru Produktif RPL dan pengelola lab komputer.",
+    "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-008",
+    "status": "offline",
+    "last_seen_at": "2026-12-05T09:00:00Z",
+    "is_favorite": false
+  },
+  {
+    "id": 9,
+    "name": "Anisa Febrianti",
+    "phone": "+62 812-0000-0009",
+    "about": "Anggota ekskul paduan suara 🎶",
+    "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-009",
+    "status": "offline",
+    "last_seen_at": "2026-12-03T21:30:00Z",
+    "is_favorite": false
+  },
+  {
+    "id": 10,
+    "name": "Bayu Samudra",
+    "phone": "+62 812-0000-0010",
+    "about": "Tim lomba web design.",
+    "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-010",
+    "status": "offline",
+    "last_seen_at": "2026-12-01T11:00:00Z",
+    "is_favorite": false
+  },
+  {
+    "id": 11,
+    "name": "Nabila Khairunnisa",
+    "phone": "+62 812-0000-0011",
+    "about": "Anggota ekskul jurnalistik.",
+    "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-011",
+    "status": "online",
+    "last_seen_at": null,
+    "is_favorite": false
+  },
+  {
+    "id": 12,
+    "name": "Yusuf Habibi",
+    "phone": "+62 812-0000-0012",
+    "about": "Teman beda kelas, XI TKJ 2.",
+    "avatar_url": "https://api.dicebear.com/10.x/avataaars/svg?seed=sekolahlab-contact-012",
+    "status": "offline",
+    "last_seen_at": "2026-12-06T18:20:00Z",
+    "is_favorite": false
+  }
+]
